@@ -65,9 +65,9 @@ the free plan and switch once you're selling at that volume.
 
 ## 3. Design direction (brand system)
 
-- **Logo:** keep the existing arrowhead mark with letters underneath (from the "FFT" tee
-  mockups in the Shopify Files library). Whether the letters change from FFT to match the new
-  name is still to be decided.
+- **Logo:** the existing split arrowhead, used without letters. Vector and print files are in
+  `logo/` in black, bone and orange. Pair it with "FIELD FORCE SUPPLY CO." in JetBrains Mono
+  where a wordmark is needed.
 - **Type:** Inter Display Black for headlines and JetBrains Mono for labels. Both use the SIL Open
   Font License, so commercial use on merchandise is allowed.
 - **Colors:** bone (#E8E2D0) and safety orange (#F26B1D) on dark garments. These read as
