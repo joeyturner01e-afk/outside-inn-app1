@@ -65,9 +65,15 @@ the free plan and switch once you're selling at that volume.
 
 ## 3. Design direction (brand system)
 
-- **Logo:** the existing split arrowhead, used without letters. Vector and print files are in
-  `logo/` in black, bone and orange. Pair it with "FIELD FORCE SUPPLY CO." in JetBrains Mono
-  where a wordmark is needed.
+- **Logo (final):** the split arrowhead with an "F" cut into each half. "SUPPLY" and "COMPANY"
+  run along the two bottom edges, matched to the same length, in Inter Display Black. Files are in
+  `logo/final/`:
+  - `ffsc-logo-*-3000.png`: the full logo (orange arrowhead with bone text, all black, all bone).
+    Use it at 4 in wide or more: chest, hoodie fronts, the back-print signature, website,
+    stickers.
+  - `ff-mark-*.svg / -3000.png`: the arrowhead with F's only, no words. Use it for small
+    spots: hats, sleeves, neck labels, favicon.
+  - Order a sample to check the small "SUPPLY COMPANY" lettering before printing in volume.
 - **Type:** Inter Display Black for headlines and JetBrains Mono for labels. Both use the SIL Open
   Font License, so commercial use on merchandise is allowed.
 - **Colors:** bone (#E8E2D0) and safety orange (#F26B1D) on dark garments. These read as
