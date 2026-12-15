@@ -17,7 +17,8 @@ LOGO_MASK = Image.open(ROOT / "brand" / "logo-mask.png").convert("L")  # arrowhe
 
 DARK = {"logo": "#CDBB91", "text": "#E6E0D0"}   # on Black, Navy, greens, Charcoal, Brown
 LIGHT = {"logo": "#111111", "text": "#111111"}  # on Sand, Sport Grey, Khaki, Stone
-LIGHT_GARMENTS = {"Sand", "Sport Grey", "Khaki", "Stone", "Natural", "White", "Ash", "Dark Heather"}
+LIGHT_GARMENTS = {"Sand", "Sport Grey", "Khaki", "Stone", "Natural", "White", "Ash",
+                  "Heather Grey", "Solid Warm Gray", "Athletic Heather"}
 THREAD = {"dark": "#B49A6A", "camo": "#F4F1E8", "light": "#111111"}   # embroidery-safe
 
 # original tee: 1536x2048 art placed at scale 0.934 on the 3951x4919 Gildan 5000 area
@@ -166,4 +167,33 @@ def hat_side(mos, color, size=(600, 300)):
     img = Image.new("RGBA", size, (0, 0, 0, 0))
     thread = THREAD["camo"] if color == "Green Camo" else THREAD["light"] if color in LIGHT_GARMENTS else THREAD["dark"]
     tracked_text(img, size[0] / 2, size[1] * 0.3, mos, size[1] * 0.4, thread, 0.10, size[0] * 0.7)
+    return img
+
+
+# ------------------------------------------------------------ tank tops
+# Tank print areas are narrower than the tee's, and a racerback's back is narrow up
+# top, so the chest logo sits a little closer to center and the back text a bit lower.
+# Physical sizes match the tee (300 dpi): chest logo ~2.8in wide, slogan caps ~1.3in.
+
+def tank_front(mos, color, size, logo_w=840, cx_off=700, top_frac=0.0):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    chest_block(img, W / 2 + cx_off, H * top_frac, logo_w, mos, inks(color)["logo"])
+    return img
+
+
+def tank_back(lines, sub, color, size, top_frac=0.10, cap=400, width_frac=0.78):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    back_block(img, W / 2, H * top_frac, cap, lines, sub, inks(color)["text"], W * width_frac)
+    return img
+
+
+def tank_back_logo(color, size, top_frac=0.10, height_frac=0.42):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    lh = H * height_frac
+    lw = lh * LOGO_MASK.width / LOGO_MASK.height
+    h = paste_logo(img, W / 2 - lw / 2, H * top_frac, lw, inks(color)["logo"])
+    tracked_text(img, W / 2, H * top_frac + h + H * 0.04, "FIELD FORCE APPAREL", H * 0.03, inks(color)["text"], 0.44, W * 0.8)
     return img

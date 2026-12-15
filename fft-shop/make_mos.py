@@ -30,7 +30,7 @@ TEE_PROFIT = 900  # tees: cost + $9, rounded up to .99 (S-XL = $24.99)
 
 
 def price_for(kind, cost):
-    if kind == "tee":
+    if kind in ("tee", "tank"):
         return (cost + TEE_PROFIT + 99) // 100 * 100 - 1 if (cost + TEE_PROFIT) % 100 != 99 else cost + TEE_PROFIT
     return round(cost * MARKUP)
 
@@ -39,6 +39,16 @@ TEE = (6, 99)
 HOODIE = (77, 99)
 PANTS = (1398, 99)
 CAP = (1447, 99)
+TANK = (880, 99)     # Gildan 5200 unisex heavy cotton tank
+WTANK = (18, 99)     # Next Level 1533 women's ideal racerback tank
+TANK_SIZE, WTANK_FRONT, WTANK_BACK = (2681, 3051), (2872, 3513), (2869, 3264)
+TANK_COLOR = {"Black": "Black", "Navy": "Navy", "Military Green": "Forest Green", "Forest Green": "Forest Green",
+              "Charcoal": "Graphite Heather", "Sport Grey": "Sport Grey", "Sand": "Sport Grey"}
+WTANK_COLOR = {"Black": "Solid Black", "Navy": "Solid Midnight Navy", "Military Green": "Solid Military Green",
+               "Forest Green": "Solid Military Green", "Charcoal": "Solid Black", "Sport Grey": "Heather Grey",
+               "Sand": "Heather Grey"}
+LOGO_TANK_COLORS = ["Black", "Navy", "Forest Green", "Graphite Heather", "Sport Grey"]
+LOGO_WTANK_COLORS = ["Solid Black", "Solid Midnight Navy", "Solid Military Green", "Solid Warm Gray", "Heather Grey"]
 HOODIE_COLORS = {"Black", "Navy", "Military Green", "Sand", "Sport Grey", "Charcoal", "Forest Green", "Dark Heather"}
 PANTS_COLORS = ["Black", "Navy", "Sand", "Sport Grey"]
 CAP_COLORS = ["Black", "Navy", "Green Camo", "Khaki", "Stone"]
@@ -53,6 +63,10 @@ DESC = {
               "kangaroo pocket. Printed and shipped from the USA.</p>",
     "pants": "<p>Gildan fleece sweatpants with an elastic waistband and drawcord, printed on the left leg. "
              "Printed and shipped from the USA.</p>",
+    "tank": "<p>Gildan 5200 heavy cotton tank: 100% cotton, classic fit, built for PT, the range and summer. "
+            "Printed and shipped from the USA.</p>",
+    "wtank": "<p>Next Level 1533 women's ideal racerback tank: lightweight, fitted, racerback cut for training "
+             "and hot days. Printed and shipped from the USA.</p>",
     "cap": "<p>Classic low-profile dad cap, 100% cotton twill, embroidered. Adjustable strap; one size fits most.</p>",
 }
 BASE_TAGS = ["FFT", "Field Force Apparel", "military", "veteran owned", "USMC MOS", "Unisex"]
@@ -146,7 +160,38 @@ def mos_products(b: Builder, d: dict):
     # front logo only: side-stitched MOS added a second embroidery location (+$12.88 cost)
     cap_groups = [([c], {"front": (house.hat_front(c, mos), 1)}) for c in CAP_COLORS]
     out.append(b.create("cap", CAP, f"FFT {mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
+    out += mos_tanks(b, d)
     return out
+
+
+def mos_tanks(b: Builder, d: dict):
+    mos, lines, job, color = d["mos"], d["lines"], d["job"], d["color"]
+    name = title_case(lines).replace(".", "")
+    tags = BASE_TAGS + [f"MOS {mos}", job.title(), "Tank tops"]
+    tc, wc = TANK_COLOR.get(color, "Black"), WTANK_COLOR.get(color, "Solid Black")
+    return [
+        b.create("tank", TANK, f"FFT {name} Tank - {mos}",
+                 [([tc], {"front": (house.tank_front(mos, tc, TANK_SIZE), 1),
+                          "back": (house.tank_back(lines, job, tc, TANK_SIZE), 1)})], ["Men's Clothing"] + tags),
+        b.create("tank", WTANK, f"FFT {name} Women's Racerback Tank - {mos}",
+                 [([wc], {"front": (house.tank_front(mos, wc, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
+                          "back": (house.tank_back(lines, job, wc, WTANK_BACK, top_frac=0.2, cap=330, width_frac=0.62), 1)})],
+                 ["Women's Clothing"] + tags),
+    ]
+
+
+def logo_tanks(b: Builder):
+    tags = BASE_TAGS + ["logo", "Tank tops"]
+    return [
+        b.create("tank", TANK, "FFT Logo Tank - Field Force Apparel",
+                 [([c], {"front": (house.tank_front(None, c, TANK_SIZE), 1),
+                         "back": (house.tank_back_logo(c, TANK_SIZE), 1)}) for c in LOGO_TANK_COLORS],
+                 ["Men's Clothing"] + tags),
+        b.create("tank", WTANK, "FFT Logo Women's Racerback Tank - Field Force Apparel",
+                 [([c], {"front": (house.tank_front(None, c, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
+                         "back": (house.tank_back_logo(c, WTANK_BACK, top_frac=0.2, height_frac=0.36), 1)})
+                  for c in LOGO_WTANK_COLORS], ["Women's Clothing"] + tags),
+    ]
 
 
 def logo_line(b: Builder):
@@ -174,6 +219,7 @@ def main():
     ap.add_argument("--mos")
     ap.add_argument("--logo-line", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--add-tanks", action="store_true", help="add tank tops to designs already in the catalog")
     a = ap.parse_args()
     today = dt.date.today().isoformat()
     api = None if a.dry_run else Printify()
@@ -195,6 +241,18 @@ def main():
         if api:
             catalog.append({"line": "mos", "mos": d["mos"], "date": today, "products": prods})
             save_catalog(catalog)
+    if a.add_tanks:
+        for e in catalog:
+            if any(p["kind"] == "tank" for p in e["products"]):
+                continue
+            if e.get("line") == "logo":
+                print("Logo tanks"); e["products"] += logo_tanks(Builder(api, ROOT / "out" / today / "logo-tanks"))
+            elif e.get("line") == "mos":
+                d = next(x for x in designs if x["mos"] == e["mos"])
+                print(f"Tanks for MOS {d['mos']}"); e["products"] += mos_tanks(Builder(api, ROOT / "out" / today / f"{d['mos']}-tanks"), d)
+            if api:
+                save_catalog(catalog)
+        return
     if not a.logo_line and not todo:
         print("No unused MOS designs left: add more to data/mos_designs.json")
 

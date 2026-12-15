@@ -33,6 +33,7 @@ PRINTIFY_SHOP_ID=29316753 python review.py                          # rebuild re
 | Back | Two-line slogan in Barlow Condensed ExtraBold, job title in wide tracking. Cream #E6E0D0 on dark |
 | Titles | `FFT <Slogan> Tee - <MOS>`, `FFT <Slogan> Hoodie - <MOS>`, `FFT <MOS> Sweatpants`, `FFT <MOS> Dad Cap` |
 | Price | Tees: cost + $9 rounded up to .99 ($24.99 S-XL). Hoodies, sweatpants, caps: cost x 1.25 |
+| Tanks | Gildan 5200 unisex (880) and Next Level 1533 women's racerback (18), Printify Choice; same chest logo + back slogan, priced like tees |
 | Caps | One embroidery location only (front): logo, with the MOS code under it on MOS caps |
 
 ## Rules
