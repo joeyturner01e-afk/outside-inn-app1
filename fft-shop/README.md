@@ -9,33 +9,38 @@ Generates military-themed apparel designs and adds them to the FFT Printify shop
 | `data/slogans.json` | Slogan bank. Add new ones here; each is used once |
 | `data/catalog.json` | Every design already made, with its Printify product ids |
 | `designs.py` | Renders print-ready PNGs (stencil, patch, dog tag, field order layouts; hats; leg prints) |
-| `make_batch.py` | Picks unused slogans, renders art, creates Printify drafts, fixes prices to keep min profit |
+| `house.py` | **FFT house style** (matches the published tees): logo + MOS on the chest, slogan + job title on the back |
+| `make_mos.py` | **Main script.** Next unused MOS designs from `data/mos_designs.json` -> tee, hoodie, sweatpants, cap drafts; `--logo-line` for logo-only products |
+| `brand/` | `logo-mask.png` (FFT arrowhead logo, high-res) and the original art it was taken from |
+| `data/mos_designs.json` | MOS design bank: code, two-line slogan, job title, tee color |
+| `make_batch.py` | Older generic style (stencil/patch layouts); not the house look |
 | `review.py` | Builds `review/` (page of Printify mockups) to publish for approval |
 | `printify.py` | Small Printify API client; `publish()` only after the owner approves |
 
 ```bash
-python make_batch.py --count 2             # render only
-PRINTIFY_SHOP_ID=29316753 python make_batch.py --count 2 --upload
-PRINTIFY_SHOP_ID=29316753 python review.py
+PRINTIFY_SHOP_ID=29316753 python make_mos.py --count 2 --dry-run   # render only, into out/
+PRINTIFY_SHOP_ID=29316753 python make_mos.py --count 2             # create drafts
+PRINTIFY_SHOP_ID=29316753 python review.py                          # rebuild review/
 ```
 
-## Product line
+## House style (matches the published FFT tees)
 
-| Product | Printify blueprint | Provider | Price |
-|---------|-------------------|----------|-------|
-| Tee | Bella+Canvas 3001 (12) | Monster Digital (29) | $27.99 |
-| Hoodie | Gildan 18500 (77) | Monster Digital (29) | $49.99 |
-| Sweatpants (leg print) | Gildan 18200 (1398) | SwiftPOD (39) | $44.99+ |
-| Dad cap (embroidered) | Yupoong 6245CM (1447) | Fulfill Engine (217) | $30.99 |
+| | |
+|---|---|
+| Tee | Gildan 5000 (blueprint 6), Printify Choice (99), one garment color per design |
+| Hoodie / sweatpants / cap | Gildan 18500 (77) / Gildan 18200 (1398) / Yupoong dad cap (1447), all Printify Choice |
+| Front | Arrowhead + FFT logo, MOS code under it, left chest. Tan #CDBB91 on dark, #111111 on light garments |
+| Back | Two-line slogan in Barlow Condensed ExtraBold, job title in wide tracking. Cream #E6E0D0 on dark |
+| Titles | `FFT <Slogan> Tee - <MOS>`, `FFT <Slogan> Hoodie - <MOS>`, `FFT <MOS> Sweatpants`, `FFT <MOS> Dad Cap` |
+| Price | Printify cost x 1.25 per size (same rule as the existing tees) |
 
 ## Rules
 
-- No official branch names, seals, insignia, rank or unit emblems, or trademarked
-  service slogans (e.g. "Semper Fi", "Army Strong", "Aim High"). The services license
-  these and enforce them. Every description carries a non-affiliation line.
-- Embroidery snaps to Printify's nearest thread: use `thread_tan`, `thread_white` or
-  `black` on hats; plain tan comes out yellow.
+- MOS codes and job titles only; no official branch names, seals, Eagle Globe and Anchor,
+  rank or unit emblems, or trademarked service slogans ("Semper Fi", "Oorah", etc.).
+  Every description carries a non-affiliation line.
+- Cap embroidery snaps to Printify's nearest thread: house.THREAD colors are tested.
+- Printify won't reuse the shop's neck-label text layer, so new tees have no neck label.
 - Nothing is published to Shopify without the owner's explicit approval.
 
-Fonts (`fonts/`) are SIL Open Font License from Google Fonts via Fontsource:
-Black Ops One, Saira Stencil One, Stardos Stencil, Allerta Stencil, Oswald, Bebas Neue.
+Fonts (`fonts/`) are SIL Open Font License (Google Fonts via Fontsource).

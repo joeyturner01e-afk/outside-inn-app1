@@ -1,244 +1,81 @@
 [
   {
-    "slogan_id": "discipline",
+    "line": "logo",
     "date": "2026-12-15",
-    "audience": "fitness",
     "products": [
       {
-        "product": "tee",
-        "files": [
-          "out/2026-12-15/discipline/tee-tan.png",
-          "out/2026-12-15/discipline/tee-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/discipline/tee-tan-preview.jpg",
-          "out/2026-12-15/discipline/tee-od-preview.jpg"
-        ],
-        "printify_id": "6b209f55f24e14996f106fc9",
-        "title": "Discipline Over Motivation Tee | FFT Military Collection",
-        "cost_range": [
-          1177,
-          1677
-        ],
-        "repriced": 0
+        "kind": "tee",
+        "title": "FFT Logo Tee - Field Force Apparel",
+        "printify_id": "6b20aa4c7a14ae396a026596"
       },
       {
-        "product": "hoodie",
-        "files": [
-          "out/2026-12-15/discipline/hoodie-tan.png",
-          "out/2026-12-15/discipline/hoodie-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/discipline/hoodie-tan-preview.jpg",
-          "out/2026-12-15/discipline/hoodie-od-preview.jpg"
-        ],
-        "printify_id": "6b209f5a9c31bec6f504f2e0",
-        "title": "Discipline Over Motivation Hoodie | FFT Military Collection",
-        "cost_range": [
-          2355,
-          2764
-        ],
-        "repriced": 0
+        "kind": "hoodie",
+        "title": "FFT Logo Hoodie - Field Force Apparel",
+        "printify_id": "6b20aa59272e20025100c728"
       },
       {
-        "product": "sweatpants",
-        "files": [
-          "out/2026-12-15/discipline/sweatpants-tan.png",
-          "out/2026-12-15/discipline/sweatpants-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/discipline/sweatpants-tan-preview.jpg",
-          "out/2026-12-15/discipline/sweatpants-od-preview.jpg"
-        ],
-        "printify_id": "6b209f5e55e78fc2620823cf",
-        "title": "Discipline Over Motivation Sweatpants | FFT Military Collection",
-        "cost_range": [
-          2503,
-          3408
-        ],
-        "repriced": 4
+        "kind": "pants",
+        "title": "FFT Logo Sweatpants",
+        "printify_id": "6b20aa5febda9b352e0be855"
       },
       {
-        "product": "hat",
-        "files": [
-          "out/2026-12-15/discipline/hat-thread_tan.png",
-          "out/2026-12-15/discipline/hat-thread_white.png",
-          "out/2026-12-15/discipline/hat-black.png"
-        ],
-        "previews": [
-          "out/2026-12-15/discipline/hat-thread_tan-preview.jpg",
-          "out/2026-12-15/discipline/hat-thread_white-preview.jpg",
-          "out/2026-12-15/discipline/hat-black-preview.jpg"
-        ],
-        "printify_id": "6b20a03ff24e14996f107153",
-        "title": "Discipline Over Motivation Dad Cap | FFT Military Collection",
-        "cost_range": [
-          2107,
-          2107
-        ],
-        "repriced": 5
+        "kind": "cap",
+        "title": "FFT Logo Dad Cap",
+        "printify_id": "6b20aa656c48b720e10ebdc4"
       }
     ]
   },
   {
-    "slogan_id": "earned-not-given",
+    "line": "mos",
+    "mos": "0331",
     "date": "2026-12-15",
-    "audience": "veterans",
     "products": [
       {
-        "product": "tee",
-        "files": [
-          "out/2026-12-15/earned-not-given/tee-tan.png",
-          "out/2026-12-15/earned-not-given/tee-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/earned-not-given/tee-tan-preview.jpg",
-          "out/2026-12-15/earned-not-given/tee-od-preview.jpg"
-        ],
-        "printify_id": "6b209f6ba9fae8508c0e84b6",
-        "title": "Earned Not Given Tee | FFT Military Collection",
-        "cost_range": [
-          1177,
-          1677
-        ],
-        "repriced": 0
+        "kind": "tee",
+        "title": "FFT Guns Up Tee - 0331",
+        "printify_id": "6b20aa6a272e20025100c73d"
       },
       {
-        "product": "hoodie",
-        "files": [
-          "out/2026-12-15/earned-not-given/hoodie-tan.png",
-          "out/2026-12-15/earned-not-given/hoodie-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/earned-not-given/hoodie-tan-preview.jpg",
-          "out/2026-12-15/earned-not-given/hoodie-od-preview.jpg"
-        ],
-        "printify_id": "6b209f73f78814ddfa0d3d30",
-        "title": "Earned Not Given Hoodie | FFT Military Collection",
-        "cost_range": [
-          2355,
-          2764
-        ],
-        "repriced": 0
+        "kind": "hoodie",
+        "title": "FFT Guns Up Hoodie - 0331",
+        "printify_id": "6b20aa7094e6ce198802ffde"
       },
       {
-        "product": "sweatpants",
-        "files": [
-          "out/2026-12-15/earned-not-given/sweatpants-tan.png",
-          "out/2026-12-15/earned-not-given/sweatpants-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/earned-not-given/sweatpants-tan-preview.jpg",
-          "out/2026-12-15/earned-not-given/sweatpants-od-preview.jpg"
-        ],
-        "printify_id": "6b209f77f78814ddfa0d3d36",
-        "title": "Earned Not Given Sweatpants | FFT Military Collection",
-        "cost_range": [
-          2503,
-          3408
-        ],
-        "repriced": 4
+        "kind": "pants",
+        "title": "FFT 0331 Sweatpants",
+        "printify_id": "6b20aa75b1a5ade93f0c267b"
       },
       {
-        "product": "hat",
-        "files": [
-          "out/2026-12-15/earned-not-given/hat-thread_tan.png",
-          "out/2026-12-15/earned-not-given/hat-thread_white.png",
-          "out/2026-12-15/earned-not-given/hat-black.png"
-        ],
-        "previews": [
-          "out/2026-12-15/earned-not-given/hat-thread_tan-preview.jpg",
-          "out/2026-12-15/earned-not-given/hat-thread_white-preview.jpg",
-          "out/2026-12-15/earned-not-given/hat-black-preview.jpg"
-        ],
-        "printify_id": "6b20a043f78814ddfa0d3eac",
-        "title": "Earned Not Given Dad Cap | FFT Military Collection",
-        "cost_range": [
-          2107,
-          2107
-        ],
-        "repriced": 5
+        "kind": "cap",
+        "title": "FFT 0331 Dad Cap",
+        "printify_id": "6b20aa7bf24e14996f10808a"
       }
     ]
   },
   {
-    "slogan_id": "mission-first",
+    "line": "mos",
+    "mos": "0341",
     "date": "2026-12-15",
-    "audience": "families",
     "products": [
       {
-        "product": "tee",
-        "files": [
-          "out/2026-12-15/mission-first/tee-tan.png",
-          "out/2026-12-15/mission-first/tee-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/mission-first/tee-tan-preview.jpg",
-          "out/2026-12-15/mission-first/tee-od-preview.jpg"
-        ],
-        "printify_id": "6b209f84c46d9c8c56027082",
-        "title": "Mission First Family Always Tee | FFT Military Collection",
-        "cost_range": [
-          1177,
-          1677
-        ],
-        "repriced": 0
+        "kind": "tee",
+        "title": "FFT Indirect and Proud Tee - 0341",
+        "printify_id": "6b20aa818c6407050e0af59a"
       },
       {
-        "product": "hoodie",
-        "files": [
-          "out/2026-12-15/mission-first/hoodie-tan.png",
-          "out/2026-12-15/mission-first/hoodie-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/mission-first/hoodie-tan-preview.jpg",
-          "out/2026-12-15/mission-first/hoodie-od-preview.jpg"
-        ],
-        "printify_id": "6b209f8a272e20025100b9fc",
-        "title": "Mission First Family Always Hoodie | FFT Military Collection",
-        "cost_range": [
-          2355,
-          2764
-        ],
-        "repriced": 0
+        "kind": "hoodie",
+        "title": "FFT Indirect and Proud Hoodie - 0341",
+        "printify_id": "6b20aa8755e78fc26208331c"
       },
       {
-        "product": "sweatpants",
-        "files": [
-          "out/2026-12-15/mission-first/sweatpants-tan.png",
-          "out/2026-12-15/mission-first/sweatpants-od.png"
-        ],
-        "previews": [
-          "out/2026-12-15/mission-first/sweatpants-tan-preview.jpg",
-          "out/2026-12-15/mission-first/sweatpants-od-preview.jpg"
-        ],
-        "printify_id": "6b209f8ff78814ddfa0d3d50",
-        "title": "Mission First Family Always Sweatpants | FFT Military Collection",
-        "cost_range": [
-          2503,
-          3408
-        ],
-        "repriced": 4
+        "kind": "pants",
+        "title": "FFT 0341 Sweatpants",
+        "printify_id": "6b20aa8c7a14ae396a0265fc"
       },
       {
-        "product": "hat",
-        "files": [
-          "out/2026-12-15/mission-first/hat-thread_tan.png",
-          "out/2026-12-15/mission-first/hat-thread_white.png",
-          "out/2026-12-15/mission-first/hat-black.png"
-        ],
-        "previews": [
-          "out/2026-12-15/mission-first/hat-thread_tan-preview.jpg",
-          "out/2026-12-15/mission-first/hat-thread_white-preview.jpg",
-          "out/2026-12-15/mission-first/hat-black-preview.jpg"
-        ],
-        "printify_id": "6b20a04755e78fc262082520",
-        "title": "Mission First Family Always Dad Cap | FFT Military Collection",
-        "cost_range": [
-          2107,
-          2107
-        ],
-        "repriced": 5
+        "kind": "cap",
+        "title": "FFT 0341 Dad Cap",
+        "printify_id": "6b20aa9355e78fc262083329"
       }
     ]
   }

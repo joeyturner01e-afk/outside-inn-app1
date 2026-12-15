@@ -1,0 +1,166 @@
+"""FFT house style: matches the original published FFT tees.
+
+Front: arrowhead + FFT logo with the MOS code under it, on the left chest.
+Back:  slogan in Barlow Condensed ExtraBold, job title under it in wide tracking.
+Measurements come from the original 1536x2048 art (brand/source/), expressed as
+fractions of the canvas so they scale to any print area.
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent
+FONT_HEAVY = ROOT / "fonts" / "barlow-condensed-800.ttf"
+LOGO_MASK = Image.open(ROOT / "brand" / "logo-mask.png").convert("L")  # arrowhead + FFT
+
+DARK = {"logo": "#CDBB91", "text": "#E6E0D0"}   # on Black, Navy, greens, Charcoal, Brown
+LIGHT = {"logo": "#111111", "text": "#111111"}  # on Sand, Sport Grey, Khaki, Stone
+LIGHT_GARMENTS = {"Sand", "Sport Grey", "Khaki", "Stone", "Natural", "White", "Ash", "Dark Heather"}
+THREAD = {"dark": "#B49A6A", "camo": "#F4F1E8", "light": "#111111"}   # embroidery-safe
+
+# original tee: 1536x2048 art placed at scale 0.934 on the 3951x4919 Gildan 5000 area
+TEE_ART = (3690, 4920)
+TEE_SCALE = 0.934
+
+
+def inks(color: str) -> dict:
+    return LIGHT if color in LIGHT_GARMENTS else DARK
+
+
+def rgba(h: str) -> tuple:
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (255,)
+
+
+def _font_for_cap(cap_px: float) -> ImageFont.FreeTypeFont:
+    probe = ImageFont.truetype(str(FONT_HEAVY), 1000)
+    l, t, r, b = probe.getbbox("H")
+    return ImageFont.truetype(str(FONT_HEAVY), max(6, int(1000 * cap_px / (b - t))))
+
+
+def _tracked_width(d, text, f, track):
+    return sum(d.textlength(c, font=f) for c in text) + track * f.size * (len(text) - 1)
+
+
+def tracked_text(img, cx, top, text, cap_px, color, track, max_w=None):
+    """Draw caps text centered at cx with its cap top at `top`; shrink to fit max_w. Returns cap height."""
+    d = ImageDraw.Draw(img)
+    f = _font_for_cap(cap_px)
+    if max_w:
+        w = _tracked_width(d, text, f, track)
+        if w > max_w:
+            cap_px *= max_w / w
+            f = _font_for_cap(cap_px)
+    w = _tracked_width(d, text, f, track)
+    off = f.getbbox("H")[1]
+    x = cx - w / 2
+    for ch in text:
+        d.text((x, top - off), ch, font=f, fill=rgba(color))
+        x += d.textlength(ch, font=f) + track * f.size
+    return cap_px
+
+
+def paste_logo(img, x, y, width, color):
+    h = int(width * LOGO_MASK.height / LOGO_MASK.width)
+    m = LOGO_MASK.resize((int(width), h), Image.LANCZOS)
+    layer = Image.new("RGBA", m.size, rgba(color))
+    layer.putalpha(m)
+    img.alpha_composite(layer, (int(x), int(y)))
+    return h
+
+
+def chest_block(img, cx, top, logo_w, mos, color):
+    """Logo with MOS code under it, centered on cx. Same proportions as the original."""
+    h = paste_logo(img, cx - logo_w / 2, top, logo_w, color)
+    if mos:
+        # original: logo 417 wide, 66px gap, MOS cap 59px
+        k = logo_w / 417
+        tracked_text(img, cx, top + h + 66 * k, mos, 59 * k, color, 0.10)
+
+
+def back_block(img, cx, top, cap, lines, sub, color, max_w):
+    """Slogan lines (cap height `cap`, pitch 1.466 cap) plus tracked job title."""
+    y = top
+    for ln in lines:
+        used = tracked_text(img, cx, y, ln, cap, color, 0.04, max_w)
+        y += used + cap * 0.466
+    y = y - cap * 0.466 + cap * 0.323
+    if sub:
+        tracked_text(img, cx, y, sub, cap * 0.317, color, 0.44, max_w)
+
+
+# ------------------------------------------------------------ product art
+
+def tee_front(mos, color, logo_scale=1.0):
+    W, H = TEE_ART
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    logo_w = W * 0.2715 * logo_scale
+    chest_block(img, W * 0.736, H * 0.080, logo_w, mos, inks(color)["logo"])
+    return img
+
+
+def tee_back(lines, sub, color):
+    W, H = TEE_ART
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    back_block(img, W * 0.4987, H * 0.0977, H * 0.0923, lines, sub, inks(color)["text"], W * 0.82)
+    return img
+
+
+def tee_back_logo(color, tagline="FIELD FORCE APPAREL"):
+    W, H = TEE_ART
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    lw = W * 0.40
+    h = paste_logo(img, W / 2 - lw / 2, H * 0.08, lw, inks(color)["logo"])
+    if tagline:
+        tracked_text(img, W / 2, H * 0.08 + h + H * 0.035, tagline, H * 0.0293, inks(color)["text"], 0.44, W * 0.8)
+    return img
+
+
+def hoodie_front(mos, color, size=(2919, 1944)):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    # same physical size as the tee chest logo (~3.3in wide at 300dpi), on the left chest
+    chest_block(img, W * 0.74, H * 0.05, 930, mos, inks(color)["logo"])
+    return img
+
+
+def hoodie_back(lines, sub, color, size=(3033, 2528)):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    back_block(img, W / 2, H * 0.06, 454, lines, sub, inks(color)["text"], W * 0.86)
+    return img
+
+
+def hoodie_back_logo(color, size=(3033, 2528)):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    lw = H * 0.62 * LOGO_MASK.width / LOGO_MASK.height
+    h = paste_logo(img, W / 2 - lw / 2, H * 0.05, lw, inks(color)["logo"])
+    tracked_text(img, W / 2, H * 0.05 + h + H * 0.06, "FIELD FORCE APPAREL", H * 0.055, inks(color)["text"], 0.44, W * 0.8)
+    return img
+
+
+def leg_logo(mos, color, size=(1200, 4800)):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    chest_block(img, W / 2, H * 0.03, W * 0.6, mos, inks(color)["logo"])
+    return img
+
+
+def hat_front(color, size=(1200, 675)):
+    W, H = size
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    thread = THREAD["camo"] if color == "Green Camo" else THREAD["light"] if color in LIGHT_GARMENTS else THREAD["dark"]
+    lh = H * 0.9
+    lw = lh * LOGO_MASK.width / LOGO_MASK.height
+    paste_logo(img, W / 2 - lw / 2, H * 0.05, lw, thread)
+    return img
+
+
+def hat_side(mos, color, size=(600, 300)):
+    img = Image.new("RGBA", size, (0, 0, 0, 0))
+    thread = THREAD["camo"] if color == "Green Camo" else THREAD["light"] if color in LIGHT_GARMENTS else THREAD["dark"]
+    tracked_text(img, size[0] / 2, size[1] * 0.3, mos, size[1] * 0.4, thread, 0.10, size[0] * 0.7)
+    return img

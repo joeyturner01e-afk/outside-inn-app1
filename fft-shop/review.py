@@ -41,8 +41,18 @@ def main():
     catalog = json.loads((ROOT / "data" / "catalog.json").read_text())
     IMG.mkdir(parents=True, exist_ok=True)
     groups = []
+    MOS = {d["mos"]: d for d in json.loads((ROOT / "data" / "mos_designs.json").read_text())}
     for e in reversed(catalog):  # newest first
-        s = SLOGANS.get(e["slogan_id"], {"lines": [e["slogan_id"]], "sub": ""})
+        if e.get("line") == "mos":
+            d = MOS[e["mos"]]
+            s = {"lines": [f'{e["mos"]} \u00b7'] + d["lines"], "sub": d["job"]}
+            e = {**e, "slogan_id": e["mos"], "audience": "FFT house style \u00b7 MOS"}
+        elif e.get("line") == "logo":
+            s = {"lines": ["Logo collection"], "sub": "FIELD FORCE APPAREL"}
+            e = {**e, "slogan_id": "logo", "audience": "FFT house style \u00b7 logo only"}
+        else:
+            s = SLOGANS.get(e["slogan_id"], {"lines": [e["slogan_id"]], "sub": ""})
+            e = {**e, "audience": "earlier style (not your house look)"}
         cards = []
         for p in e["products"]:
             pr = api.get_product(p["printify_id"])
@@ -53,11 +63,16 @@ def main():
             fn = f"{p['printify_id']}.jpg"
             if imgs and not (IMG / fn).exists():
                 fetch_img(imgs[0]["src"], IMG / fn)
+            has_back = any(ph["position"] == "back" and ph["images"] for pa in pr["print_areas"] for ph in pa["placeholders"])
+            back = [i for i in pr["images"] if has_back and i.get("position") == "back" and dv in i["variant_ids"]]
+            bfn = f"{p['printify_id']}-back.jpg"
+            if back and not (IMG / bfn).exists():
+                fetch_img(back[0]["src"], IMG / bfn)
             profit = [v["price"] - v["cost"] for v in en]
             colors = sorted({o["title"] for o in next((x["values"] for x in pr["options"] if x["type"] == "color"), [])
                              if any(o["id"] in v["options"] for v in en)})
             cards.append({
-                "img": f"img/{fn}" if imgs else "", "title": pr["title"].split(" | ")[0],
+                "img": f"img/{fn}" if imgs else "", "back": f"img/{bfn}" if back else "", "title": pr["title"].split(" | ")[0].replace(" - Field Force Apparel", ""),
                 "price": money(min(v["price"] for v in en)) + ("" if len({v['price'] for v in en}) == 1 else "+"),
                 "profit": f"{money(min(profit))}–{money(max(profit))}", "colors": ", ".join(colors),
                 "status": "Published" if pr.get("external") else "Draft", "id": pr["id"],
@@ -101,7 +116,7 @@ h2{font:400 clamp(24px,3.4vw,32px)/1.1 'Black Ops One',Impact,sans-serif;margin:
 .meta{font-size:14px;color:var(--mute);margin-left:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.c img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;display:block}
+.c img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;display:block}.c img+img{border-top:1px solid var(--line)}
 .b{padding:12px 14px 14px;display:grid;gap:4px;font-size:14px}
 .t{font:700 17px/1.2 Oswald,sans-serif}
 .row{display:flex;justify-content:space-between;gap:8px}
@@ -115,7 +130,7 @@ code{font-size:14px;overflow-wrap:anywhere}
 </style></head><body>
 <header><div class="w">
 <h1>FFT design review</h1>
-<p>New military-themed designs, set up in Printify as drafts. Nothing here is live in the Shopify store until you approve it.</p>
+<p>New FFT designs in your house style: logo and MOS code on the chest, slogan on the back. They are set up in Printify as drafts. Nothing here is live in the Shopify store until you approve it.</p>
 <div class="stats"><div><b>__S__</b><span>designs</span></div><div><b>__N__</b><span>products</span></div><div><b>__D__</b><span>waiting for approval</span></div></div>
 </div></header>
 <main><div class="w">
@@ -129,6 +144,7 @@ const G=__DATA__;
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('list').innerHTML=G.map(g=>`<section><div class="hd"><h2>${e(g.name)}</h2><span class="sub">${e(g.sub)}</span><span class="meta">${e(g.aud)} · added ${e(g.date)}</span></div>
 <div class="grid">${g.cards.map(c=>`<article class="c">${c.img?`<img src="${e(c.img)}" alt="${e(c.title)} mockup" loading="lazy">`:''}
+${c.back?`<img src="${e(c.back)}" alt="${e(c.title)} back" loading="lazy">`:''}
 <div class="b"><div class="t">${e(c.title)}</div>
 <div class="row"><span>Price</span><span>${e(c.price)}</span></div>
 <div class="row"><span>Profit per sale</span><span>${e(c.profit)}</span></div>
