@@ -78,5 +78,86 @@
         "printify_id": "6b20aa9355e78fc262083329"
       }
     ]
+  },
+  {
+    "line": "mos",
+    "mos": "0621",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT No Comm No Bomb Tee - 0621",
+        "printify_id": "6b20ab9d55e78fc2620834c7"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT No Comm No Bomb Hoodie - 0621",
+        "printify_id": "6b20aba2f24e14996f108208"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0621 Sweatpants",
+        "printify_id": "6b20aba8c46d9c8c5602811d"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0621 Dad Cap",
+        "printify_id": "6b20abae7a14ae396a026780"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "1371",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Build It Breach It Tee - 1371",
+        "printify_id": "6b20abb49c31bec6f505027e"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Build It Breach It Hoodie - 1371",
+        "printify_id": "6b20abb994e6ce198803016e"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 1371 Sweatpants",
+        "printify_id": "6b20abbe902a8c9e29059c1e"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 1371 Dad Cap",
+        "printify_id": "6b20abc5b1a5ade93f0c282a"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "3043",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT It's on Backorder Tee - 3043",
+        "printify_id": "6b20abcb272e20025100c8e7"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT It's on Backorder Hoodie - 3043",
+        "printify_id": "6b20abd194e6ce198803017f"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 3043 Sweatpants",
+        "printify_id": "6b20abd76c48b720e10ebf9f"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 3043 Dad Cap",
+        "printify_id": "6b20abdd6c48b720e10ebfa6"
+      }
+    ]
   }
 ]

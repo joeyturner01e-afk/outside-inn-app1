@@ -129,7 +129,7 @@ def hoodie_front(mos, color, size=(2919, 1944)):
 def hoodie_back(lines, sub, color, size=(3033, 2528)):
     W, H = size
     img = Image.new("RGBA", size, (0, 0, 0, 0))
-    back_block(img, W / 2, H * 0.06, 454, lines, sub, inks(color)["text"], W * 0.86)
+    back_block(img, W / 2, H * 0.17, 454, lines, sub, inks(color)["text"], W * 0.86)  # below the hood
     return img
 
 
