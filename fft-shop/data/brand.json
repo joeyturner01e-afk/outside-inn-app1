@@ -1,0 +1,164 @@
+{
+  "brand": "FFT",
+  "palette": {
+    "od_green": "#4B5320",
+    "ranger_green": "#3E4A35",
+    "coyote_brown": "#81613C",
+    "desert_tan": "#D2B48C",
+    "khaki": "#C3B091",
+    "gunmetal": "#2C3539",
+    "navy": "#1F2A44",
+    "black": "#151515",
+    "flag_red": "#9E1B32"
+  },
+  "inks": {
+    "tan": "#D9C29A",
+    "sand": "#E8DCC0",
+    "od": "#3F4A22",
+    "black": "#1A1A1A",
+    "red": "#A3202F",
+    "thread_tan": "#B49A6A",
+    "thread_white": "#F4F1E8"
+  },
+  "products": {
+    "tee": {
+      "name": "Tee",
+      "blueprint_id": 12,
+      "print_provider_id": 29,
+      "position": "front",
+      "canvas": [
+        3319,
+        3761
+      ],
+      "distress": true,
+      "price_cents": 2799,
+      "min_profit_cents": 900,
+      "color_groups": [
+        {
+          "colors": [
+            "Military Green",
+            "Army",
+            "Olive",
+            "Heather Olive",
+            "Black",
+            "Brown",
+            "Navy"
+          ],
+          "ink": "tan",
+          "accent": "red"
+        },
+        {
+          "colors": [
+            "Natural",
+            "Soft Cream"
+          ],
+          "ink": "od",
+          "accent": "red"
+        }
+      ]
+    },
+    "hoodie": {
+      "name": "Hoodie",
+      "blueprint_id": 77,
+      "print_provider_id": 29,
+      "position": "front",
+      "canvas": [
+        3709,
+        2472
+      ],
+      "distress": true,
+      "price_cents": 4999,
+      "min_profit_cents": 1400,
+      "color_groups": [
+        {
+          "colors": [
+            "Military Green",
+            "Black",
+            "Navy",
+            "Charcoal",
+            "Forest Green"
+          ],
+          "ink": "tan",
+          "accent": "red"
+        },
+        {
+          "colors": [
+            "Sand"
+          ],
+          "ink": "od",
+          "accent": "red"
+        }
+      ]
+    },
+    "sweatpants": {
+      "name": "Sweatpants",
+      "blueprint_id": 1398,
+      "print_provider_id": 39,
+      "position": "left_leg_front",
+      "canvas": [
+        1200,
+        4800
+      ],
+      "distress": true,
+      "price_cents": 4499,
+      "min_profit_cents": 1200,
+      "color_groups": [
+        {
+          "colors": [
+            "Black",
+            "Navy"
+          ],
+          "ink": "tan",
+          "accent": "red"
+        },
+        {
+          "colors": [
+            "Sand",
+            "Sport Grey"
+          ],
+          "ink": "od",
+          "accent": "red"
+        }
+      ]
+    },
+    "hat": {
+      "name": "Dad Cap",
+      "blueprint_id": 1447,
+      "print_provider_id": 217,
+      "position": "front",
+      "canvas": [
+        1200,
+        675
+      ],
+      "distress": false,
+      "price_cents": 2799,
+      "min_profit_cents": 900,
+      "color_groups": [
+        {
+          "colors": [
+            "Black",
+            "Navy"
+          ],
+          "ink": "thread_tan",
+          "accent": "thread_tan"
+        },
+        {
+          "colors": [
+            "Green Camo"
+          ],
+          "ink": "thread_white",
+          "accent": "thread_white"
+        },
+        {
+          "colors": [
+            "Khaki",
+            "Stone"
+          ],
+          "ink": "black",
+          "accent": "black"
+        }
+      ],
+      "note": "Embroidered. Printify snaps art to its nearest thread color: thread_tan reads as tan, plain tan reads as yellow."
+    }
+  }
+}
