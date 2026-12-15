@@ -41,7 +41,7 @@ class Printify:
                     time.sleep(2 ** attempt * 2)
                     continue
                 raise PrintifyError(f"{method} {path} -> {e.code}: {msg[:800]}") from None
-            except urllib.error.URLError:
+            except (urllib.error.URLError, ConnectionError, TimeoutError):
                 if attempt < retries - 1:
                     time.sleep(2 ** attempt * 2)
                     continue
