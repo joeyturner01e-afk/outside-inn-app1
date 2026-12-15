@@ -1,6 +1,6 @@
-# Field Force: Niche Research and First Product Launch Plan
+# Field Force Supply Company: Niche Research and First Product Launch Plan
 
-Prepared 2026-12-15 for the Shopify store "Field Force Tactical" (currently on a **trial plan**; it
+Prepared 2026-12-15 for **Field Force Supply Company** (Shopify store currently on a **trial plan**; it
 can't take orders until a paid plan is chosen).
 
 **How to read the numbers:** figures marked **(verified)** come from Printify's or Shopify's own
@@ -24,11 +24,10 @@ every **(est.)** figure in the Printify product editor before you set a final pr
 Lead with **oilfield and field-crew trades**. It's specific, you have real local access to the
 buyers, and the inside jokes are hard for a generic POD seller to fake.
 
-**Pushback on the name:** "Field Force **Tactical**" signals tactical gear and military kit. That
-puts you up against Grunt Style-type brands and tactical-gear sellers, and it muddies a trades
-position. I'd consider **"Field Force"** or **"Field Force Supply Co."** and keep "tactical" out of
-the brand. That's your call. Either way, search the USPTO for the name in **Class 25 (clothing)**
-before you invest in branding. I haven't run that search.
+**Brand name:** **Field Force Supply Company**, shortened to "Field Force Supply Co." on
+garments and labels. It reads as a crew outfitter rather than a military brand, which suits the
+trades position. Before you invest in branding, search the USPTO for the name in **Class 25
+(clothing)**. I haven't run that search.
 
 ---
 
@@ -37,7 +36,7 @@ before you invest in branding. I haven't run that search.
 | # | Product | Concept | Printify blank | Retail (free US shipping) | Est. profit |
 |---|---|---|---|---|---|
 | 1 | **Hitch Life 14/14 tee** *(first product, see §4)* | Back: a 28-day rotation calendar with 14 days on and 14 off. Front: a small "14/14" chest mark. | Bella+Canvas 3001 | $34.99 | ~$14.95 |
-| 2 | **Crew Issue hoodie** | The brand's core piece. Small "FIELD FORCE" on the left chest; back reads "CREW ISSUE / NOT FOR OFFICE USE" in stencil-style type. | Gildan 18500 | $59.99 | ~$26.38 |
+| 2 | **Crew Issue hoodie** | The brand's core piece. Small "FIELD FORCE SUPPLY CO." on the left chest; back reads "CREW ISSUE / NOT FOR OFFICE USE" in stencil-style type. | Gildan 18500 | $59.99 | ~$26.38 |
 | 3 | **Tower Fuel mug** | "DAY TOWER / NIGHT TOWER" split design with the same coffee on both sides | White ceramic 11oz | $21.99 + shipping, or bundle-only | ~$5.41 if shipping is free (weak) |
 | 4 | **Daylight Is a Rumor long-sleeve** | For night-shift crews. A sun icon with a strike-through, plus a shift clock. | Gildan 2400 long-sleeve | $39.99 | Verify cost |
 | 5 | **Hard-hat sticker pack** | Six small decals (14/14, Hitch Life, Crew Issue, Tower Fuel and others). Hard-hat stickers are a real trade tradition. | Printify kiss-cut stickers | $9.99 per pack | Verify cost |
@@ -189,7 +188,7 @@ buying gifts. The buying moments are **day 1 and day 14 of a hitch**, payday, an
 
 **Launch email (to your first list):**
 - Subject: "Built for the rotation"
-- Body: the story behind Field Force, the grid design, free shipping, and a reply prompt asking
+- Body: the story behind Field Force Supply Company, the grid design, free shipping, and a reply prompt asking
   for their hitch schedule
 
 **Influencers:** oilfield creators on TikTok and YouTube with 5k–50k followers. Offer a free
@@ -203,7 +202,7 @@ period. Avoid running permanent sales.
 
 ### Step 10: Launch checklist
 - [ ] Pick a Shopify plan. The store is on a trial and can't sell yet.
-- [ ] Search the USPTO, Class 25, for "Hitch Life" and "Field Force." Note that finding no
+- [ ] Search the USPTO, Class 25, for "Hitch Life" and "Field Force Supply Company." Note that finding no
       conflict is **not** legal clearance; consult an attorney for anything you plan to scale.
 - [ ] Connect Printify to Shopify.
 - [ ] Create the product in Printify on the 3001, upload both PNGs, and check placement.
