@@ -25,7 +25,14 @@ from printify import Printify, PrintifyError  # noqa: E402
 DATA = ROOT / "data"
 REF = json.loads((DATA / "house_reference.json").read_text())
 CATALOG = DATA / "catalog.json"
-MARKUP = 1.25  # existing FFT tees: price = cost x 1.25
+MARKUP = 1.25  # existing FFT tees were cost x 1.25; still used for hoodies, pants, caps
+TEE_PROFIT = 900  # tees: cost + $9, rounded up to .99 (S-XL = $24.99)
+
+
+def price_for(kind, cost):
+    if kind == "tee":
+        return (cost + TEE_PROFIT + 99) // 100 * 100 - 1 if (cost + TEE_PROFIT) % 100 != 99 else cost + TEE_PROFIT
+    return round(cost * MARKUP)
 
 # blueprint, provider (Printify Choice, like the existing tees)
 TEE = (6, 99)
@@ -113,7 +120,7 @@ class Builder:
                 prod = self.api.create_product(body)
             else:
                 raise
-        fix = [{"id": v["id"], "price": round(v["cost"] * MARKUP)} for v in prod["variants"] if v["is_enabled"]]
+        fix = [{"id": v["id"], "price": price_for(kind, v["cost"])} for v in prod["variants"] if v["is_enabled"]]
         self.api.update_product(prod["id"], {"variants": fix})
         en = [v for v in prod["variants"] if v["is_enabled"]]
         print(f"  {title:<58} {len(en):>2} variants  cost ${min(v['cost'] for v in en)/100:.2f}+  -> {prod['id']}")
@@ -136,7 +143,8 @@ def mos_products(b: Builder, d: dict):
                         ["Hoodies", "Sweatshirts"] + tags))
     pant_groups = [([c], {"left_leg_front": (house.leg_logo(mos, c), 1)}) for c in PANTS_COLORS]
     out.append(b.create("pants", PANTS, f"FFT {mos} Sweatpants", pant_groups, ["Sweatpants", "Joggers"] + tags))
-    cap_groups = [([c], {"front": (house.hat_front(c), 1), "left_hat_embroidery": (house.hat_side(mos, c), 1)}) for c in CAP_COLORS]
+    # front logo only: side-stitched MOS added a second embroidery location (+$12.88 cost)
+    cap_groups = [([c], {"front": (house.hat_front(c, mos), 1)}) for c in CAP_COLORS]
     out.append(b.create("cap", CAP, f"FFT {mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
     return out
 

@@ -149,13 +149,16 @@ def leg_logo(mos, color, size=(1200, 4800)):
     return img
 
 
-def hat_front(color, size=(1200, 675)):
+def hat_front(color, mos=None, size=(1200, 675)):
+    """Embroidered front: logo, or logo with the MOS code under it (one stitch location)."""
     W, H = size
     img = Image.new("RGBA", size, (0, 0, 0, 0))
     thread = THREAD["camo"] if color == "Green Camo" else THREAD["light"] if color in LIGHT_GARMENTS else THREAD["dark"]
-    lh = H * 0.9
+    lh = H * (0.68 if mos else 0.9)
     lw = lh * LOGO_MASK.width / LOGO_MASK.height
-    paste_logo(img, W / 2 - lw / 2, H * 0.05, lw, thread)
+    paste_logo(img, W / 2 - lw / 2, H * 0.04, lw, thread)
+    if mos:
+        tracked_text(img, W / 2, H * 0.04 + lh + H * 0.06, mos, H * 0.17, thread, 0.10)
     return img
 
 

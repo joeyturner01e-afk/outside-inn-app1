@@ -32,7 +32,8 @@ PRINTIFY_SHOP_ID=29316753 python review.py                          # rebuild re
 | Front | Arrowhead + FFT logo, MOS code under it, left chest. Tan #CDBB91 on dark, #111111 on light garments |
 | Back | Two-line slogan in Barlow Condensed ExtraBold, job title in wide tracking. Cream #E6E0D0 on dark |
 | Titles | `FFT <Slogan> Tee - <MOS>`, `FFT <Slogan> Hoodie - <MOS>`, `FFT <MOS> Sweatpants`, `FFT <MOS> Dad Cap` |
-| Price | Printify cost x 1.25 per size (same rule as the existing tees) |
+| Price | Tees: cost + $9 rounded up to .99 ($24.99 S-XL). Hoodies, sweatpants, caps: cost x 1.25 |
+| Caps | One embroidery location only (front): logo, with the MOS code under it on MOS caps |
 
 ## Rules
 
