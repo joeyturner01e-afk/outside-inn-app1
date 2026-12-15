@@ -46,3 +46,21 @@ PRINTIFY_SHOP_ID=29316753 python review.py                          # rebuild re
 - Nothing is published to Shopify without the owner's explicit approval.
 
 Fonts (`fonts/`) are SIL Open Font License (Google Fonts via Fontsource).
+
+## MOS series
+
+Every MOS in `data/mos_designs.json` (161 Marine Corps enlisted codes, current and legacy) gets the same six
+products in the same colors; only the number, slogan and job title change:
+
+| Product | Colors |
+|---|---|
+| Tee (Gildan 5000) | Black, Military Green, Navy, Sand |
+| Hoodie (Gildan 18500) | Black, Military Green, Navy, Sand |
+| Sweatpants (Gildan 18200) | Black, Navy, Sand, Sport Grey |
+| Dad cap (embroidered) | Black, Navy, Green Camo, Khaki, Stone |
+| Unisex tank (Gildan 5200) | Black, Navy, Forest Green, Sport Grey |
+| Women's racerback (Next Level 1533) | Solid Black, Solid Midnight Navy, Solid Military Green, Heather Grey |
+
+`make_mos.py` reads the live shop before building and skips any product whose title already exists, so a
+run can't create duplicates. MOS marked `original_tee` keep the owner's original tee; only the other five
+products are added. `--upgrade CODE ...` moves an older MOS's tee, hoodie and tanks onto these colors.

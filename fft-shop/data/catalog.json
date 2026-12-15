@@ -219,5 +219,264 @@
         "printify_id": "6b20b1f6c46d9c8c56028826"
       }
     ]
+  },
+  {
+    "line": "mos",
+    "mos": "0321",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Seen By No One Tee - 0321",
+        "printify_id": "6b20b167272e20025100cfd8"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Seen By No One Hoodie - 0321",
+        "printify_id": "6b20b16e9c31bec6f5050902"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0321 Sweatpants",
+        "printify_id": "6b20b174902a8c9e2905a319"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0321 Dad Cap",
+        "printify_id": "6b20b17a94e6ce1988030826"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Seen By No One Tank - 0321",
+        "printify_id": "6b20b236ebda9b352e0bf1c5"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Seen By No One Women's Racerback Tank - 0321",
+        "printify_id": "6b20b23a902a8c9e2905a410"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "0352",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Fire and Forget Tee - 0352",
+        "printify_id": "6b20b17f9c31bec6f5050924"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Fire and Forget Hoodie - 0352",
+        "printify_id": "6b20b18555e78fc262083bad"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0352 Sweatpants",
+        "printify_id": "6b20b18ba9fae8508c0e9b7e"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0352 Dad Cap",
+        "printify_id": "6b20b190902a8c9e2905a336"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Fire and Forget Tank - 0352",
+        "printify_id": "6b20b23f7a14ae396a026f98"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Fire and Forget Women's Racerback Tank - 0352",
+        "printify_id": "6b20b244c46d9c8c5602889c"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "0311",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Embrace the Suck Tee - 0311",
+        "printify_id": "6b209c7d55e78fc262081fa8"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Embrace the Suck Hoodie - 0311",
+        "printify_id": "6b20b396f78814ddfa0d5669"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0311 Sweatpants",
+        "printify_id": "6b20b39c272e20025100d234"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0311 Dad Cap",
+        "printify_id": "6b20b3a19c31bec6f5050b81"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Embrace the Suck Tank - 0311",
+        "printify_id": "6b20b3ad272e20025100d24b"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Embrace the Suck Women's Racerback Tank - 0311",
+        "printify_id": "6b20b3b76c48b720e10ec92b"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "0811",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT King of Battle Tee - 0811",
+        "printify_id": "6b209cbe55e78fc262082002"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT King of Battle Hoodie - 0811",
+        "printify_id": "6b20b3c37a14ae396a027181"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0811 Sweatpants",
+        "printify_id": "6b20b3c9272e20025100d276"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0811 Dad Cap",
+        "printify_id": "6b20b3cfd710c6f2470d849e"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT King of Battle Tank - 0811",
+        "printify_id": "6b20b3d9b1a5ade93f0c3281"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT King of Battle Women's Racerback Tank - 0811",
+        "printify_id": "6b20b3e4d710c6f2470d84b1"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "0431",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT If It Ships Tee - 0431",
+        "printify_id": "6b209c34902a8c9e2905867a"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT If It Ships Hoodie - 0431",
+        "printify_id": "6b20b3f3f78814ddfa0d56d3"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0431 Sweatpants",
+        "printify_id": "6b20b3f9f78814ddfa0d56da"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0431 Dad Cap",
+        "printify_id": "6b20b3fe443f310c030199bc"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT If It Ships Tank - 0431",
+        "printify_id": "6b20b40a55e78fc262083ecd"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT If It Ships Women's Racerback Tank - 0431",
+        "printify_id": "6b20b4136c48b720e10ec998"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "0481",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Nothing Moves Tee - 0481",
+        "printify_id": "6b209bcb94e6ce198802ed07"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Nothing Moves Hoodie - 0481",
+        "printify_id": "6b20b4209c31bec6f5050c13"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 0481 Sweatpants",
+        "printify_id": "6b20b426f24e14996f108c63"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 0481 Dad Cap",
+        "printify_id": "6b20b42bf78814ddfa0d5703"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Nothing Moves Tank - 0481",
+        "printify_id": "6b20b435f24e14996f108c6b"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Nothing Moves Women's Racerback Tank - 0481",
+        "printify_id": "6b20b43ff24e14996f108c7e"
+      }
+    ]
+  },
+  {
+    "line": "mos",
+    "mos": "1812",
+    "date": "2026-12-15",
+    "products": [
+      {
+        "kind": "tee",
+        "title": "FFT Steel on Target Tee - 1812",
+        "printify_id": "6b209b62f24e14996f106a0f"
+      },
+      {
+        "kind": "hoodie",
+        "title": "FFT Steel on Target Hoodie - 1812",
+        "printify_id": "6b20b44bd80b71ac3606b3a3"
+      },
+      {
+        "kind": "pants",
+        "title": "FFT 1812 Sweatpants",
+        "printify_id": "6b20b4517a14ae396a0271fd"
+      },
+      {
+        "kind": "cap",
+        "title": "FFT 1812 Dad Cap",
+        "printify_id": "6b20b457902a8c9e2905a687"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Steel on Target Tank - 1812",
+        "printify_id": "6b20b462f24e14996f108ccb"
+      },
+      {
+        "kind": "tank",
+        "title": "FFT Steel on Target Women's Racerback Tank - 1812",
+        "printify_id": "6b20b46cf24e14996f108ce5"
+      }
+    ]
   }
 ]

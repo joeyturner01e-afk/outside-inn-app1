@@ -1,26 +1,1300 @@
 [
-  {"mos": "0331", "lines": ["GUNS", "UP"],               "job": "MACHINE GUNNER",         "color": "Black"},
-  {"mos": "0341", "lines": ["INDIRECT", "AND PROUD"],    "job": "MORTARMAN",              "color": "Military Green"},
-  {"mos": "0621", "lines": ["NO COMM", "NO BOMB"],       "job": "FIELD RADIO OPERATOR",   "color": "Navy"},
-  {"mos": "1371", "lines": ["BUILD IT.", "BREACH IT."],  "job": "COMBAT ENGINEER",        "color": "Sand"},
-  {"mos": "3043", "lines": ["IT'S ON", "BACKORDER"],     "job": "SUPPLY",                 "color": "Sport Grey"},
-  {"mos": "0321", "lines": ["SEEN BY", "NO ONE"],        "job": "RECONNAISSANCE",         "color": "Charcoal"},
-  {"mos": "0352", "lines": ["FIRE AND", "FORGET"],       "job": "ANTITANK MISSILEMAN",    "color": "Forest Green"},
-  {"mos": "0861", "lines": ["CALL IT", "IN"],            "job": "FIRE SUPPORT",           "color": "Black"},
-  {"mos": "1833", "lines": ["SHIP", "TO SHORE"],         "job": "AAV CREWMAN",            "color": "Navy"},
-  {"mos": "2111", "lines": ["YOUR RIFLE", "WORKS"],      "job": "SMALL ARMS REPAIRER",    "color": "Military Green"},
-  {"mos": "3521", "lines": ["IF IT ROLLS", "WE FIX IT"], "job": "MOTOR T MECHANIC",       "color": "Sand"},
-  {"mos": "3531", "lines": ["THE CONVOY", "DOESN'T WAIT"], "job": "MOTOR VEHICLE OPERATOR", "color": "Black"},
-  {"mos": "5811", "lines": ["SLOW", "DOWN"],             "job": "MILITARY POLICE",        "color": "Sport Grey"},
-  {"mos": "7051", "lines": ["RUN TOWARD", "THE FIRE"],   "job": "CRASH FIRE RESCUE",      "color": "Charcoal"},
-  {"mos": "0231", "lines": ["WE", "KNOW"],               "job": "INTELLIGENCE",           "color": "Black"},
-  {"mos": "0111", "lines": ["PAPERWORK", "WINS WARS"],   "job": "ADMIN",                  "color": "Navy"},
-  {"mos": "2336", "lines": ["IF YOU SEE", "ME RUNNING"], "job": "EOD TECHNICIAN",         "color": "Forest Green"},
-  {"mos": "6531", "lines": ["WE ARM", "WHAT FLIES"],     "job": "AVIATION ORDNANCE",      "color": "Military Green"},
-  {"mos": "0313", "lines": ["EIGHT", "WHEELS DEEP"],     "job": "LAV CREWMAN",            "color": "Sand"},
-  {"mos": "0451", "lines": ["PACKED", "WITH CARE"],      "job": "AIR DELIVERY",           "color": "Sport Grey"},
-  {"mos": "0369", "lines": ["LEAD FROM", "THE FRONT"],   "job": "INFANTRY UNIT LEADER",   "color": "Black"},
-  {"mos": "3381", "lines": ["CHOW", "IS UP"],            "job": "FOOD SERVICE",           "color": "Charcoal"},
-  {"mos": "1141", "lines": ["LIGHTS", "ON"],             "job": "ELECTRICIAN",            "color": "Navy"},
-  {"mos": "0844", "lines": ["MATH", "THAT HITS"],        "job": "FIRE CONTROL",           "color": "Forest Green"}
+ {
+  "mos": "0311",
+  "lines": [
+   "EMBRACE",
+   "THE SUCK"
+  ],
+  "job": "RIFLEMAN",
+  "name": "Embrace the Suck",
+  "original_tee": true
+ },
+ {
+  "mos": "0811",
+  "lines": [
+   "KING OF",
+   "BATTLE"
+  ],
+  "job": "FIELD ARTILLERY",
+  "name": "King of Battle",
+  "original_tee": true
+ },
+ {
+  "mos": "0431",
+  "lines": [
+   "IF IT SHIPS,",
+   "WE PLANNED IT"
+  ],
+  "job": "EMBARKATION",
+  "name": "If It Ships",
+  "original_tee": true
+ },
+ {
+  "mos": "0481",
+  "lines": [
+   "NOTHING MOVES",
+   "UNTIL WE SAY SO"
+  ],
+  "job": "LANDING SUPPORT",
+  "name": "Nothing Moves",
+  "original_tee": true
+ },
+ {
+  "mos": "1812",
+  "lines": [
+   "STEEL ON",
+   "TARGET"
+  ],
+  "job": "SABOT UP",
+  "name": "Steel on Target",
+  "original_tee": true
+ },
+ {
+  "mos": "0331",
+  "lines": [
+   "GUNS",
+   "UP"
+  ],
+  "job": "MACHINE GUNNER"
+ },
+ {
+  "mos": "0341",
+  "lines": [
+   "INDIRECT",
+   "AND PROUD"
+  ],
+  "job": "MORTARMAN"
+ },
+ {
+  "mos": "0621",
+  "lines": [
+   "NO COMM",
+   "NO BOMB"
+  ],
+  "job": "FIELD RADIO OPERATOR"
+ },
+ {
+  "mos": "1371",
+  "lines": [
+   "BUILD IT.",
+   "BREACH IT."
+  ],
+  "job": "COMBAT ENGINEER"
+ },
+ {
+  "mos": "3043",
+  "lines": [
+   "IT'S ON",
+   "BACKORDER"
+  ],
+  "job": "SUPPLY"
+ },
+ {
+  "mos": "0321",
+  "lines": [
+   "SEEN BY",
+   "NO ONE"
+  ],
+  "job": "RECONNAISSANCE"
+ },
+ {
+  "mos": "0352",
+  "lines": [
+   "FIRE AND",
+   "FORGET"
+  ],
+  "job": "ANTITANK MISSILEMAN"
+ },
+ {
+  "mos": "0861",
+  "lines": [
+   "CALL IT",
+   "IN"
+  ],
+  "job": "FIRE SUPPORT"
+ },
+ {
+  "mos": "1833",
+  "lines": [
+   "SHIP",
+   "TO SHORE"
+  ],
+  "job": "AAV CREWMAN"
+ },
+ {
+  "mos": "2111",
+  "lines": [
+   "YOUR RIFLE",
+   "WORKS"
+  ],
+  "job": "SMALL ARMS REPAIRER"
+ },
+ {
+  "mos": "3521",
+  "lines": [
+   "IF IT ROLLS",
+   "WE FIX IT"
+  ],
+  "job": "MOTOR T MECHANIC"
+ },
+ {
+  "mos": "3531",
+  "lines": [
+   "THE CONVOY",
+   "DOESN'T WAIT"
+  ],
+  "job": "MOTOR VEHICLE OPERATOR"
+ },
+ {
+  "mos": "5811",
+  "lines": [
+   "SLOW",
+   "DOWN"
+  ],
+  "job": "MILITARY POLICE"
+ },
+ {
+  "mos": "7051",
+  "lines": [
+   "RUN TOWARD",
+   "THE FIRE"
+  ],
+  "job": "CRASH FIRE RESCUE"
+ },
+ {
+  "mos": "0231",
+  "lines": [
+   "WE",
+   "KNOW"
+  ],
+  "job": "INTELLIGENCE"
+ },
+ {
+  "mos": "0111",
+  "lines": [
+   "PAPERWORK",
+   "WINS WARS"
+  ],
+  "job": "ADMIN"
+ },
+ {
+  "mos": "2336",
+  "lines": [
+   "IF YOU SEE",
+   "ME RUNNING"
+  ],
+  "job": "EOD TECHNICIAN"
+ },
+ {
+  "mos": "6531",
+  "lines": [
+   "WE ARM",
+   "WHAT FLIES"
+  ],
+  "job": "AVIATION ORDNANCE"
+ },
+ {
+  "mos": "0313",
+  "lines": [
+   "EIGHT",
+   "WHEELS DEEP"
+  ],
+  "job": "LAV CREWMAN"
+ },
+ {
+  "mos": "0451",
+  "lines": [
+   "PACKED",
+   "WITH CARE"
+  ],
+  "job": "AIR DELIVERY"
+ },
+ {
+  "mos": "0369",
+  "lines": [
+   "LEAD FROM",
+   "THE FRONT"
+  ],
+  "job": "INFANTRY UNIT LEADER"
+ },
+ {
+  "mos": "3381",
+  "lines": [
+   "CHOW",
+   "IS UP"
+  ],
+  "job": "FOOD SERVICE"
+ },
+ {
+  "mos": "1141",
+  "lines": [
+   "LIGHTS",
+   "ON"
+  ],
+  "job": "ELECTRICIAN"
+ },
+ {
+  "mos": "0844",
+  "lines": [
+   "MATH",
+   "THAT HITS"
+  ],
+  "job": "FIRE CONTROL"
+ },
+ {
+  "mos": "0171",
+  "lines": [
+   "DATA IN",
+   "ORDERS OUT"
+  ],
+  "job": "MIS ANALYST"
+ },
+ {
+  "mos": "0211",
+  "lines": [
+   "TRUST NO ONE",
+   "VERIFY EVERYONE"
+  ],
+  "job": "CI / HUMINT"
+ },
+ {
+  "mos": "0241",
+  "lines": [
+   "SEEN FROM",
+   "ABOVE"
+  ],
+  "job": "IMAGERY ANALYST"
+ },
+ {
+  "mos": "0261",
+  "lines": [
+   "I KNOW",
+   "WHERE YOU ARE"
+  ],
+  "job": "GEOGRAPHIC INTEL"
+ },
+ {
+  "mos": "0291",
+  "lines": [
+   "KNOW THE",
+   "ENEMY"
+  ],
+  "job": "INTEL CHIEF"
+ },
+ {
+  "mos": "0317",
+  "lines": [
+   "ONE SHOT",
+   "ONE KILL"
+  ],
+  "job": "SCOUT SNIPER"
+ },
+ {
+  "mos": "0351",
+  "lines": [
+   "BREACH",
+   "AND CLEAR"
+  ],
+  "job": "ASSAULTMAN"
+ },
+ {
+  "mos": "0372",
+  "lines": [
+   "TIP OF",
+   "THE SPEAR"
+  ],
+  "job": "CRITICAL SKILLS OPERATOR"
+ },
+ {
+  "mos": "0411",
+  "lines": [
+   "TRACK IT.",
+   "FIX IT."
+  ],
+  "job": "MAINTENANCE MANAGEMENT"
+ },
+ {
+  "mos": "0471",
+  "lines": [
+   "NO ONE",
+   "LEFT BEHIND"
+  ],
+  "job": "PERSONNEL RETRIEVAL"
+ },
+ {
+  "mos": "0491",
+  "lines": [
+   "MOVE THE",
+   "MISSION"
+  ],
+  "job": "LOGISTICS CHIEF"
+ },
+ {
+  "mos": "0511",
+  "lines": [
+   "PLAN THE",
+   "FIGHT"
+  ],
+  "job": "MAGTF PLANNER"
+ },
+ {
+  "mos": "0627",
+  "lines": [
+   "SIGNAL",
+   "FROM SPACE"
+  ],
+  "job": "SATELLITE COMMS"
+ },
+ {
+  "mos": "0631",
+  "lines": [
+   "DID YOU TRY",
+   "RESTARTING IT"
+  ],
+  "job": "NETWORK ADMIN"
+ },
+ {
+  "mos": "0639",
+  "lines": [
+   "THE NETWORK",
+   "IS UP"
+  ],
+  "job": "NETWORK CHIEF"
+ },
+ {
+  "mos": "0671",
+  "lines": [
+   "KEEP THE",
+   "SYSTEMS UP"
+  ],
+  "job": "SYSTEMS ADMIN"
+ },
+ {
+  "mos": "0679",
+  "lines": [
+   "UPTIME IS",
+   "MISSION TIME"
+  ],
+  "job": "SYSTEMS CHIEF"
+ },
+ {
+  "mos": "0681",
+  "lines": [
+   "LOCKED",
+   "DOWN"
+  ],
+  "job": "INFORMATION SECURITY"
+ },
+ {
+  "mos": "0699",
+  "lines": [
+   "COMMS",
+   "ARE UP"
+  ],
+  "job": "COMM CHIEF"
+ },
+ {
+  "mos": "0814",
+  "lines": [
+   "RAIN",
+   "FROM AFAR"
+  ],
+  "job": "ROCKET ARTILLERY"
+ },
+ {
+  "mos": "0842",
+  "lines": [
+   "WE SEE IT",
+   "COMING"
+  ],
+  "job": "ARTILLERY RADAR"
+ },
+ {
+  "mos": "0848",
+  "lines": [
+   "FIRE",
+   "MISSION"
+  ],
+  "job": "ARTILLERY OPS CHIEF"
+ },
+ {
+  "mos": "1142",
+  "lines": [
+   "KEEP THE",
+   "POWER ON"
+  ],
+  "job": "ELECTRICAL REPAIR"
+ },
+ {
+  "mos": "1161",
+  "lines": [
+   "STAY",
+   "FROSTY"
+  ],
+  "job": "REFRIGERATION"
+ },
+ {
+  "mos": "1169",
+  "lines": [
+   "WATER. POWER.",
+   "COLD AIR."
+  ],
+  "job": "UTILITIES CHIEF"
+ },
+ {
+  "mos": "1171",
+  "lines": [
+   "NO WATER",
+   "NO WAR"
+  ],
+  "job": "WATER SUPPORT"
+ },
+ {
+  "mos": "1316",
+  "lines": [
+   "WELD IT",
+   "OR BUILD IT"
+  ],
+  "job": "METAL WORKER"
+ },
+ {
+  "mos": "1341",
+  "lines": [
+   "IF IT'S BROKE",
+   "I FIX IT"
+  ],
+  "job": "ENGINEER MECHANIC"
+ },
+ {
+  "mos": "1345",
+  "lines": [
+   "MOVE",
+   "MOUNTAINS"
+  ],
+  "job": "HEAVY EQUIPMENT"
+ },
+ {
+  "mos": "1349",
+  "lines": [
+   "BIG IRON",
+   "BIG JOBS"
+  ],
+  "job": "ENGINEER CHIEF"
+ },
+ {
+  "mos": "1361",
+  "lines": [
+   "MEASURE",
+   "TWICE"
+  ],
+  "job": "ENGINEER ASSISTANT"
+ },
+ {
+  "mos": "1391",
+  "lines": [
+   "FUEL THE",
+   "FIGHT"
+  ],
+  "job": "BULK FUEL"
+ },
+ {
+  "mos": "1721",
+  "lines": [
+   "FIGHT ON",
+   "THE WIRE"
+  ],
+  "job": "CYBER WARFARE"
+ },
+ {
+  "mos": "1751",
+  "lines": [
+   "WIN THE",
+   "NARRATIVE"
+  ],
+  "job": "INFLUENCE"
+ },
+ {
+  "mos": "1799",
+  "lines": [
+   "OWN THE",
+   "NETWORK"
+  ],
+  "job": "CYBER CHIEF"
+ },
+ {
+  "mos": "2131",
+  "lines": [
+   "KEEP THE",
+   "BIG GUNS UP"
+  ],
+  "job": "ARTILLERY TECH"
+ },
+ {
+  "mos": "2141",
+  "lines": [
+   "KEEP THEM",
+   "SWIMMING"
+  ],
+  "job": "AAV REPAIR"
+ },
+ {
+  "mos": "2146",
+  "lines": [
+   "KEEP THE STEEL",
+   "ROLLING"
+  ],
+  "job": "TANK REPAIR"
+ },
+ {
+  "mos": "2147",
+  "lines": [
+   "EIGHT WHEELS",
+   "ZERO EXCUSES"
+  ],
+  "job": "LAV REPAIR"
+ },
+ {
+  "mos": "2161",
+  "lines": [
+   "MADE",
+   "TO SPEC"
+  ],
+  "job": "MACHINIST"
+ },
+ {
+  "mos": "2171",
+  "lines": [
+   "SEE IN",
+   "THE DARK"
+  ],
+  "job": "OPTICS REPAIR"
+ },
+ {
+  "mos": "2181",
+  "lines": [
+   "EVERY WEAPON",
+   "READY"
+  ],
+  "job": "ORDNANCE CHIEF"
+ },
+ {
+  "mos": "2311",
+  "lines": [
+   "NO AMMO",
+   "NO MISSION"
+  ],
+  "job": "AMMO TECH"
+ },
+ {
+  "mos": "2621",
+  "lines": [
+   "LISTEN",
+   "CLOSELY"
+  ],
+  "job": "SIGINT / EW"
+ },
+ {
+  "mos": "2631",
+  "lines": [
+   "READ THE",
+   "SPECTRUM"
+  ],
+  "job": "ELINT / EW"
+ },
+ {
+  "mos": "2641",
+  "lines": [
+   "I HEARD",
+   "THAT"
+  ],
+  "job": "CRYPTOLOGIC LINGUIST"
+ },
+ {
+  "mos": "2651",
+  "lines": [
+   "EYES IN",
+   "THE SKY"
+  ],
+  "job": "ISR ENGINEER"
+ },
+ {
+  "mos": "2691",
+  "lines": [
+   "OWN THE",
+   "SPECTRUM"
+  ],
+  "job": "SIGINT CHIEF"
+ },
+ {
+  "mos": "2841",
+  "lines": [
+   "RADIO",
+   "CHECK"
+  ],
+  "job": "RADIO REPAIR"
+ },
+ {
+  "mos": "2862",
+  "lines": [
+   "SOLDER",
+   "AND SWEAT"
+  ],
+  "job": "ELECTRONICS TECH"
+ },
+ {
+  "mos": "2871",
+  "lines": [
+   "WITHIN",
+   "TOLERANCE"
+  ],
+  "job": "CALIBRATION"
+ },
+ {
+  "mos": "2891",
+  "lines": [
+   "FIX THE",
+   "SIGNAL"
+  ],
+  "job": "ELECTRONICS CHIEF"
+ },
+ {
+  "mos": "3044",
+  "lines": [
+   "SIGN ON",
+   "THE LINE"
+  ],
+  "job": "CONTRACTING"
+ },
+ {
+  "mos": "3051",
+  "lines": [
+   "IF IT'S HERE",
+   "I KNOW WHERE"
+  ],
+  "job": "WAREHOUSE"
+ },
+ {
+  "mos": "3052",
+  "lines": [
+   "PACKED",
+   "TO SURVIVE"
+  ],
+  "job": "PACKAGING"
+ },
+ {
+  "mos": "3112",
+  "lines": [
+   "RIGHT GEAR",
+   "RIGHT PLACE"
+  ],
+  "job": "DISTRIBUTION"
+ },
+ {
+  "mos": "3432",
+  "lines": [
+   "NO PAY",
+   "NO WAY"
+  ],
+  "job": "FINANCE"
+ },
+ {
+  "mos": "3451",
+  "lines": [
+   "FUND THE",
+   "FIGHT"
+  ],
+  "job": "RESOURCE ANALYST"
+ },
+ {
+  "mos": "3529",
+  "lines": [
+   "KEEP 'EM",
+   "ROLLING"
+  ],
+  "job": "MOTOR T CHIEF"
+ },
+ {
+  "mos": "3537",
+  "lines": [
+   "CONVOY",
+   "READY"
+  ],
+  "job": "MOTOR T OPS"
+ },
+ {
+  "mos": "4133",
+  "lines": [
+   "TAKE CARE",
+   "OF YOUR OWN"
+  ],
+  "job": "COMMUNITY SERVICES"
+ },
+ {
+  "mos": "4421",
+  "lines": [
+   "READ THE",
+   "FINE PRINT"
+  ],
+  "job": "LEGAL SERVICES"
+ },
+ {
+  "mos": "4512",
+  "lines": [
+   "DRAW THE",
+   "LINE"
+  ],
+  "job": "COMBAT GRAPHICS"
+ },
+ {
+  "mos": "4541",
+  "lines": [
+   "I WAS",
+   "THERE"
+  ],
+  "job": "COMBAT PHOTOGRAPHER"
+ },
+ {
+  "mos": "4571",
+  "lines": [
+   "ALWAYS",
+   "ROLLING"
+  ],
+  "job": "COMBAT VIDEOGRAPHER"
+ },
+ {
+  "mos": "4591",
+  "lines": [
+   "TELL THE",
+   "STORY"
+  ],
+  "job": "COMM STRATEGY"
+ },
+ {
+  "mos": "5519",
+  "lines": [
+   "LEAD THE",
+   "BAND"
+  ],
+  "job": "BANDLEADER"
+ },
+ {
+  "mos": "5524",
+  "lines": [
+   "PLAY IT",
+   "LOUD"
+  ],
+  "job": "MUSICIAN"
+ },
+ {
+  "mos": "5711",
+  "lines": [
+   "GAS!",
+   "GAS! GAS!"
+  ],
+  "job": "CBRN DEFENSE"
+ },
+ {
+  "mos": "5769",
+  "lines": [
+   "MASK UP",
+   "OR ELSE"
+  ],
+  "job": "CBRN CHIEF"
+ },
+ {
+  "mos": "5821",
+  "lines": [
+   "FOLLOW THE",
+   "EVIDENCE"
+  ],
+  "job": "CRIMINAL INVESTIGATOR"
+ },
+ {
+  "mos": "5831",
+  "lines": [
+   "KEYS",
+   "AND CUFFS"
+  ],
+  "job": "CORRECTIONS"
+ },
+ {
+  "mos": "5939",
+  "lines": [
+   "CLEAR",
+   "COMMS"
+  ],
+  "job": "AVIATION COMMS"
+ },
+ {
+  "mos": "5942",
+  "lines": [
+   "PAINT",
+   "THE SKY"
+  ],
+  "job": "AVIATION RADAR"
+ },
+ {
+  "mos": "5948",
+  "lines": [
+   "ALWAYS",
+   "SCANNING"
+  ],
+  "job": "RADAR TECH"
+ },
+ {
+  "mos": "5951",
+  "lines": [
+   "WEATHER",
+   "OR NOT"
+  ],
+  "job": "MET EQUIPMENT"
+ },
+ {
+  "mos": "5952",
+  "lines": [
+   "GUIDE THEM",
+   "HOME"
+  ],
+  "job": "NAVAIDS"
+ },
+ {
+  "mos": "5953",
+  "lines": [
+   "EVERY BLIP",
+   "COUNTS"
+  ],
+  "job": "ATC RADAR"
+ },
+ {
+  "mos": "5954",
+  "lines": [
+   "TOWER",
+   "COPIES"
+  ],
+  "job": "ATC COMMS"
+ },
+ {
+  "mos": "5974",
+  "lines": [
+   "DATA",
+   "LINKED"
+  ],
+  "job": "TACTICAL DATA"
+ },
+ {
+  "mos": "5979",
+  "lines": [
+   "RUN THE",
+   "AIR PICTURE"
+  ],
+  "job": "TAOM TECH"
+ },
+ {
+  "mos": "6012",
+  "lines": [
+   "THE BIRD",
+   "FLIES TODAY"
+  ],
+  "job": "MAINTENANCE CONTROL"
+ },
+ {
+  "mos": "6019",
+  "lines": [
+   "NO BIRD",
+   "LEFT BROKE"
+  ],
+  "job": "MAINTENANCE CHIEF"
+ },
+ {
+  "mos": "6042",
+  "lines": [
+   "EVERY TOOL",
+   "ACCOUNTED FOR"
+  ],
+  "job": "IMRL"
+ },
+ {
+  "mos": "6046",
+  "lines": [
+   "NOT LOGGED?",
+   "DIDN'T HAPPEN"
+  ],
+  "job": "MAINTENANCE DATA"
+ },
+ {
+  "mos": "6048",
+  "lines": [
+   "GEAR",
+   "THAT SAVES"
+  ],
+  "job": "FLIGHT EQUIPMENT"
+ },
+ {
+  "mos": "6062",
+  "lines": [
+   "UNDER",
+   "PRESSURE"
+  ],
+  "job": "HYDRAULICS"
+ },
+ {
+  "mos": "6072",
+  "lines": [
+   "KEEP THE",
+   "LINE MOVING"
+  ],
+  "job": "SUPPORT EQUIPMENT"
+ },
+ {
+  "mos": "6073",
+  "lines": [
+   "POWER ON",
+   "THE LINE"
+  ],
+  "job": "SE ELECTRICIAN"
+ },
+ {
+  "mos": "6074",
+  "lines": [
+   "KEEP IT",
+   "COLD"
+  ],
+  "job": "CRYOGENICS"
+ },
+ {
+  "mos": "6092",
+  "lines": [
+   "BENT",
+   "NOT BROKEN"
+  ],
+  "job": "STRUCTURES"
+ },
+ {
+  "mos": "6113",
+  "lines": [
+   "HEAVY",
+   "LIFTER"
+  ],
+  "job": "CH-53 MECHANIC"
+ },
+ {
+  "mos": "6114",
+  "lines": [
+   "SKIDS",
+   "UP"
+  ],
+  "job": "UH/AH-1 MECHANIC"
+ },
+ {
+  "mos": "6116",
+  "lines": [
+   "ROTORS",
+   "TURNING"
+  ],
+  "job": "MV-22 MECHANIC"
+ },
+ {
+  "mos": "6123",
+  "lines": [
+   "FEEL THE",
+   "POWER"
+  ],
+  "job": "T-64 POWER PLANTS"
+ },
+ {
+  "mos": "6124",
+  "lines": [
+   "TURN",
+   "AND BURN"
+  ],
+  "job": "T-700 POWER PLANTS"
+ },
+ {
+  "mos": "6132",
+  "lines": [
+   "BALANCED",
+   "BLADES"
+  ],
+  "job": "DYNAMIC COMPONENTS"
+ },
+ {
+  "mos": "6153",
+  "lines": [
+   "HOLD IT",
+   "TOGETHER"
+  ],
+  "job": "CH-53 AIRFRAMES"
+ },
+ {
+  "mos": "6156",
+  "lines": [
+   "TILT",
+   "AND HOLD"
+  ],
+  "job": "MV-22 AIRFRAMES"
+ },
+ {
+  "mos": "6173",
+  "lines": [
+   "CLEAR",
+   "ABOVE"
+  ],
+  "job": "CH-53 CREW CHIEF"
+ },
+ {
+  "mos": "6174",
+  "lines": [
+   "DOORS",
+   "OPEN"
+  ],
+  "job": "UH-1 CREW CHIEF"
+ },
+ {
+  "mos": "6176",
+  "lines": [
+   "RAMP",
+   "DOWN"
+  ],
+  "job": "MV-22 CREW CHIEF"
+ },
+ {
+  "mos": "6216",
+  "lines": [
+   "FOUR ENGINES",
+   "STRONG"
+  ],
+  "job": "KC-130 MECHANIC"
+ },
+ {
+  "mos": "6217",
+  "lines": [
+   "READY FOR",
+   "LAUNCH"
+  ],
+  "job": "F/A-18 MECHANIC"
+ },
+ {
+  "mos": "6218",
+  "lines": [
+   "FIFTH",
+   "GENERATION"
+  ],
+  "job": "F-35 MECHANIC"
+ },
+ {
+  "mos": "6256",
+  "lines": [
+   "SKIN IN",
+   "THE GAME"
+  ],
+  "job": "KC-130 AIRFRAMES"
+ },
+ {
+  "mos": "6276",
+  "lines": [
+   "LOAD IT",
+   "RIGHT"
+  ],
+  "job": "KC-130 LOADMASTER"
+ },
+ {
+  "mos": "6286",
+  "lines": [
+   "SAFE",
+   "TO FLY"
+  ],
+  "job": "SAFETY EQUIPMENT"
+ },
+ {
+  "mos": "6316",
+  "lines": [
+   "FIND",
+   "THE WAY"
+  ],
+  "job": "KC-130 COMM / NAV"
+ },
+ {
+  "mos": "6317",
+  "lines": [
+   "LOCK",
+   "ON"
+  ],
+  "job": "F/A-18 AVIONICS"
+ },
+ {
+  "mos": "6322",
+  "lines": [
+   "WIRED",
+   "FOR LIFT"
+  ],
+  "job": "CH-53 AVIONICS"
+ },
+ {
+  "mos": "6324",
+  "lines": [
+   "ARMED",
+   "AND WIRED"
+  ],
+  "job": "UH/AH-1 AVIONICS"
+ },
+ {
+  "mos": "6326",
+  "lines": [
+   "WIRED",
+   "TO TILT"
+  ],
+  "job": "MV-22 AVIONICS"
+ },
+ {
+  "mos": "6336",
+  "lines": [
+   "CURRENT",
+   "EVENTS"
+  ],
+  "job": "KC-130 ELECTRICAL"
+ },
+ {
+  "mos": "6337",
+  "lines": [
+   "HOT",
+   "WIRES"
+  ],
+  "job": "F/A-18 ELECTRICAL"
+ },
+ {
+  "mos": "6338",
+  "lines": [
+   "STEALTH",
+   "WIRED"
+  ],
+  "job": "F-35 AVIONICS"
+ },
+ {
+  "mos": "6423",
+  "lines": [
+   "SMALL",
+   "WORK"
+  ],
+  "job": "MICROMINIATURE REPAIR"
+ },
+ {
+  "mos": "6483",
+  "lines": [
+   "SECURE THE",
+   "SIGNAL"
+  ],
+  "job": "COMM / NAV / CRYPTO"
+ },
+ {
+  "mos": "6492",
+  "lines": [
+   "PRECISELY",
+   "RIGHT"
+  ],
+  "job": "PME CALIBRATION"
+ },
+ {
+  "mos": "6541",
+  "lines": [
+   "BOMBS ON",
+   "TARGET"
+  ],
+  "job": "ORDNANCE SYSTEMS"
+ },
+ {
+  "mos": "6672",
+  "lines": [
+   "PARTS",
+   "ARE HERE"
+  ],
+  "job": "AVIATION SUPPLY"
+ },
+ {
+  "mos": "6694",
+  "lines": [
+   "LOGGED",
+   "IN"
+  ],
+  "job": "ALIMS"
+ },
+ {
+  "mos": "6842",
+  "lines": [
+   "FORECAST",
+   "CALLS FOR WIN"
+  ],
+  "job": "METOC"
+ },
+ {
+  "mos": "7011",
+  "lines": [
+   "BUILD THE",
+   "RUNWAY"
+  ],
+  "job": "AIRFIELD SYSTEMS"
+ },
+ {
+  "mos": "7041",
+  "lines": [
+   "FLIGHT",
+   "PLANNED"
+  ],
+  "job": "AVIATION OPS"
+ },
+ {
+  "mos": "7212",
+  "lines": [
+   "NOTHING",
+   "FLIES OVER"
+  ],
+  "job": "LAAD GUNNER"
+ },
+ {
+  "mos": "7234",
+  "lines": [
+   "KEEP THE",
+   "SCOPES HOT"
+  ],
+  "job": "AIR CONTROL"
+ },
+ {
+  "mos": "7236",
+  "lines": [
+   "OWN THE",
+   "AIRSPACE"
+  ],
+  "job": "AIR DEFENSE CONTROL"
+ },
+ {
+  "mos": "7240",
+  "lines": [
+   "CLEARED",
+   "HOT"
+  ],
+  "job": "TACTICAL AIR CONTROL"
+ },
+ {
+  "mos": "7242",
+  "lines": [
+   "SUPPORT",
+   "FROM ABOVE"
+  ],
+  "job": "AIR SUPPORT OPS"
+ },
+ {
+  "mos": "7257",
+  "lines": [
+   "CLEARED",
+   "TO LAND"
+  ],
+  "job": "AIR TRAFFIC CONTROL"
+ },
+ {
+  "mos": "7314",
+  "lines": [
+   "NO PILOT",
+   "NO PROBLEM"
+  ],
+  "job": "UAS OPERATOR"
+ }
 ]

@@ -1,6 +1,6 @@
 """Create FFT house-style products in Printify as unpublished drafts.
 
-    python make_mos.py --count 2          # next 2 unused MOS designs (tee, hoodie, sweatpants, cap each)
+    python make_mos.py --count 2          # next 2 unused MOS designs (tee, hoodie, sweatpants, cap, 2 tanks each)
     python make_mos.py --mos 0331         # one specific MOS
     python make_mos.py --logo-line        # the logo-only collection (run once)
     add --dry-run to render art into out/ without touching Printify
@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -52,6 +53,11 @@ LOGO_WTANK_COLORS = ["Solid Black", "Solid Midnight Navy", "Solid Military Green
 HOODIE_COLORS = {"Black", "Navy", "Military Green", "Sand", "Sport Grey", "Charcoal", "Forest Green", "Dark Heather"}
 PANTS_COLORS = ["Black", "Navy", "Sand", "Sport Grey"]
 CAP_COLORS = ["Black", "Navy", "Green Camo", "Khaki", "Stone"]
+# every MOS gets the same products in the same colors; only the number and slogan change
+SERIES_TEE = ["Black", "Military Green", "Navy", "Sand"]
+SERIES_HOODIE = ["Black", "Military Green", "Navy", "Sand"]
+SERIES_TANK = ["Black", "Navy", "Forest Green", "Sport Grey"]
+SERIES_WTANK = ["Solid Black", "Solid Midnight Navy", "Solid Military Green", "Heather Grey"]
 LOGO_TEE_COLORS = ["Black", "Military Green", "Navy", "Sand", "Sport Grey"]
 LOGO_HOODIE_COLORS = ["Black", "Military Green", "Navy", "Sand", "Charcoal"]
 
@@ -87,8 +93,9 @@ def title_case(lines):
 
 
 class Builder:
-    def __init__(self, api: Printify | None, outdir: Path):
-        self.api, self.outdir, self.vcache = api, outdir, {}
+    def __init__(self, api: Printify | None, outdir: Path, existing: dict | None = None, upgrade=False):
+        self.api, self.outdir, self.vcache, self.existing = api, outdir, {}, existing or {}
+        self.upgrade = upgrade   # re-apply art/colors to products already in the shop
         outdir.mkdir(parents=True, exist_ok=True)
 
     def variants(self, bp):
@@ -103,11 +110,15 @@ class Builder:
 
     def create(self, kind, bp, title, groups, tags, neck=False, default_color=None):
         """groups: list of (colors, {position: (PIL image, scale)})"""
+        if title in self.existing and not self.upgrade:   # already in the shop (e.g. an original tee, or a re-run): keep it
+            print(f"  {title:<58} already in shop -> {self.existing[title]}")
+            return {"kind": kind, "title": title, "printify_id": self.existing[title]}
         print_areas, enabled = [], []
         for colors, placements in groups:
             phs = []
             for pos, (img, scale) in placements.items():
-                iid = self.upload(img, f"{title.lower().replace(' ', '-').replace('|', '')}-{pos}-{colors[0].replace(' ', '')}.png")
+                slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+                iid = self.upload(img, f"{slug}-{pos}-{colors[0].replace(' ', '')}.png")
                 phs.append({"position": pos, "images": [{"id": iid, "x": 0.5, "y": 0.5, "scale": scale, "angle": 0}]})
             if neck:
                 phs.append({"position": "neck", "images": [{"id": REF["neck_image_id"], "x": 0.5, "y": 0.5, "scale": 1, "angle": 0}]})
@@ -125,6 +136,25 @@ class Builder:
         body = {"title": title, "description": DESC[kind] + DISCLAIMER, "blueprint_id": bp[0], "print_provider_id": bp[1],
                 "variants": [{"id": i, "price": 1991, "is_enabled": True, "is_default": i == default_id} for i in enabled],
                 "print_areas": print_areas, "tags": tags}
+        if title in self.existing:   # upgrade in place: same product, new colors/art
+            pid = self.existing[title]
+            old = self.api.get_product(pid)
+            body["variants"] = [{"id": v["id"], "price": v["price"], "is_enabled": v["id"] in enabled,
+                                 "is_default": v["id"] == default_id} for v in old["variants"]]
+            body["print_areas"] = [{**pa, "placeholders": [p for p in pa["placeholders"] if p["position"] != "neck"]}
+                                   for pa in print_areas]
+            # Printify wants every variant (disabled ones too) listed in some print area
+            rest = [v["id"] for v in old["variants"] if v["id"] not in enabled]
+            body["print_areas"][0] = {**body["print_areas"][0], "variant_ids": body["print_areas"][0]["variant_ids"] + rest}
+            self.api.update_product(pid, {"variants": body["variants"], "print_areas": body["print_areas"]})
+            prod = self.api.get_product(pid)
+            fix = [{"id": v["id"], "price": price_for(kind, v["cost"])} for v in prod["variants"] if v["is_enabled"]]
+            self.api.update_product(pid, {"variants": fix})
+            live = bool(prod.get("external"))
+            if live:
+                self.api.publish(pid)   # was already approved and live; push the update to Shopify
+            print(f"  {title:<58} upgraded to {len(fix)} variants{' (republished)' if live else ''} -> {pid}")
+            return {"kind": kind, "title": title, "printify_id": pid}
         try:
             prod = self.api.create_product(body)
         except PrintifyError as e:
@@ -141,41 +171,50 @@ class Builder:
         return {"kind": kind, "title": title, "printify_id": prod["id"]}
 
 
-def mos_products(b: Builder, d: dict):
-    mos, lines, job, color = d["mos"], d["lines"], d["job"], d["color"]
-    name = title_case(lines).replace(".", "")
+def mos_titles(d):
+    name = d.get("name") or title_case(d["lines"]).replace(".", "")
+    m = d["mos"]
+    return [f"FFT {name} Tee - {m}", f"FFT {name} Hoodie - {m}", f"FFT {m} Sweatpants", f"FFT {m} Dad Cap",
+            f"FFT {name} Tank - {m}", f"FFT {name} Women's Racerback Tank - {m}"]
+
+
+def mos_products(b: Builder, d: dict, skip=()):
+    mos, lines, job = d["mos"], d["lines"], d["job"]
+    name = d.get("name") or title_case(lines).replace(".", "")
     tags = BASE_TAGS + [f"MOS {mos}", job.title()]
     out = []
     out.append(b.create("tee", TEE, f"FFT {name} Tee - {mos}",
-                        [([color], {"front": (house.tee_front(mos, color), house.TEE_SCALE),
-                                    "back": (house.tee_back(lines, job, color), house.TEE_SCALE)})],
+                        [([c], {"front": (house.tee_front(mos, c), house.TEE_SCALE),
+                                "back": (house.tee_back(lines, job, c), house.TEE_SCALE)}) for c in SERIES_TEE],
                         ["Men's Clothing", "T-shirts", "Women's Clothing", "Regular fit", "Crew neck"] + tags, neck=True))
-    hc = color if color in HOODIE_COLORS else "Black"
     out.append(b.create("hoodie", HOODIE, f"FFT {name} Hoodie - {mos}",
-                        [([hc], {"front": (house.hoodie_front(mos, hc), 1),
-                                 "back": (house.hoodie_back(lines, job, hc), 1)})],
+                        [([c], {"front": (house.hoodie_front(mos, c), 1),
+                                "back": (house.hoodie_back(lines, job, c), 1)}) for c in SERIES_HOODIE],
                         ["Hoodies", "Sweatshirts"] + tags))
-    pant_groups = [([c], {"left_leg_front": (house.leg_logo(mos, c), 1)}) for c in PANTS_COLORS]
-    out.append(b.create("pants", PANTS, f"FFT {mos} Sweatpants", pant_groups, ["Sweatpants", "Joggers"] + tags))
-    # front logo only: side-stitched MOS added a second embroidery location (+$12.88 cost)
-    cap_groups = [([c], {"front": (house.hat_front(c, mos), 1)}) for c in CAP_COLORS]
-    out.append(b.create("cap", CAP, f"FFT {mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
+    if "pants" not in skip:
+        pant_groups = [([c], {"left_leg_front": (house.leg_logo(mos, c), 1)}) for c in PANTS_COLORS]
+        out.append(b.create("pants", PANTS, f"FFT {mos} Sweatpants", pant_groups, ["Sweatpants", "Joggers"] + tags))
+    if "cap" not in skip:
+        # front logo only: side-stitched MOS added a second embroidery location (+$12.88 cost)
+        cap_groups = [([c], {"front": (house.hat_front(c, mos), 1)}) for c in CAP_COLORS]
+        out.append(b.create("cap", CAP, f"FFT {mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
     out += mos_tanks(b, d)
     return out
 
 
 def mos_tanks(b: Builder, d: dict):
-    mos, lines, job, color = d["mos"], d["lines"], d["job"], d["color"]
-    name = title_case(lines).replace(".", "")
+    mos, lines, job = d["mos"], d["lines"], d["job"]
+    name = d.get("name") or title_case(lines).replace(".", "")
     tags = BASE_TAGS + [f"MOS {mos}", job.title(), "Tank tops"]
-    tc, wc = TANK_COLOR.get(color, "Black"), WTANK_COLOR.get(color, "Solid Black")
     return [
         b.create("tank", TANK, f"FFT {name} Tank - {mos}",
-                 [([tc], {"front": (house.tank_front(mos, tc, TANK_SIZE), 1),
-                          "back": (house.tank_back(lines, job, tc, TANK_SIZE), 1)})], ["Men's Clothing"] + tags),
+                 [([c], {"front": (house.tank_front(mos, c, TANK_SIZE), 1),
+                         "back": (house.tank_back(lines, job, c, TANK_SIZE), 1)}) for c in SERIES_TANK],
+                 ["Men's Clothing"] + tags),
         b.create("tank", WTANK, f"FFT {name} Women's Racerback Tank - {mos}",
-                 [([wc], {"front": (house.tank_front(mos, wc, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
-                          "back": (house.tank_back(lines, job, wc, WTANK_BACK, top_frac=0.2, cap=330, width_frac=0.62), 1)})],
+                 [([c], {"front": (house.tank_front(mos, c, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
+                         "back": (house.tank_back(lines, job, c, WTANK_BACK, top_frac=0.2, cap=330, width_frac=0.62), 1)})
+                  for c in SERIES_WTANK],
                  ["Women's Clothing"] + tags),
     ]
 
@@ -213,20 +252,45 @@ def logo_line(b: Builder):
     return out
 
 
+def shop_titles(api):
+    """{title: product id} for everything in the Printify shop."""
+    found, page = {}, 1
+    while True:
+        r = api.list_products(page=page, limit=50)
+        if not r["data"]:   # Printify's last_page/total are unreliable; page until empty
+            return found
+        for p in r["data"]:
+            found[p["title"]] = p["id"]
+        page += 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=0)
     ap.add_argument("--mos")
     ap.add_argument("--logo-line", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--upgrade", nargs="*", metavar="MOS",
+                    help="re-apply the uniform color series to existing tees/hoodies/tanks of these MOS")
     ap.add_argument("--add-tanks", action="store_true", help="add tank tops to designs already in the catalog")
     a = ap.parse_args()
     today = dt.date.today().isoformat()
     api = None if a.dry_run else Printify()
     catalog = load_catalog()
     designs = json.loads((DATA / "mos_designs.json").read_text())
-    used = {e.get("mos") for e in catalog if e.get("line") == "mos"}
-    todo = [d for d in designs if d["mos"] == a.mos] if a.mos else [d for d in designs if d["mos"] not in used][: a.count]
+    existing = shop_titles(api) if api else {}
+    # a MOS is done when all six of its products are in the shop (checked live, so a lost catalog
+    # save can never cause duplicates); designs with an original tee only get the missing products
+    done = lambda d: all(t in existing for t in mos_titles(d))
+    todo = [d for d in designs if d["mos"] == a.mos] if a.mos else [d for d in designs if not done(d)][: a.count]
+    if a.upgrade:
+        for m in a.upgrade:
+            d = next(x for x in designs if x["mos"] == m)
+            print(f"Upgrade MOS {m}")
+            assert not d.get("original_tee"), "original tees keep the owner's art"
+            b = Builder(api, ROOT / "out" / today / f"{m}-upgrade", existing, upgrade=True)
+            mos_products(b, d, skip=("pants", "cap"))   # pants and caps already come in every color
+        return
     if a.logo_line:
         print("Logo collection")
         b = Builder(api, ROOT / "out" / today / "logo")
@@ -236,9 +300,10 @@ def main():
             save_catalog(catalog)
     for d in todo:
         print(f"MOS {d['mos']}: {' '.join(d['lines'])} / {d['job']}")
-        b = Builder(api, ROOT / "out" / today / d["mos"])
+        b = Builder(api, ROOT / "out" / today / d["mos"], existing)
         prods = mos_products(b, d)
         if api:
+            catalog = [e for e in catalog if e.get("mos") != d["mos"]]
             catalog.append({"line": "mos", "mos": d["mos"], "date": today, "products": prods})
             save_catalog(catalog)
     if a.add_tanks:
