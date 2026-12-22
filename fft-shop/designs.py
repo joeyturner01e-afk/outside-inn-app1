@@ -1,4 +1,4 @@
-"""FFT design generator: renders print-ready transparent PNGs from a slogan.
+"""Field Force Supply Company design generator: renders print-ready transparent PNGs from a slogan.
 
 Each product gets art sized to its Printify print area (see data/brand.json),
 so the image can be placed at scale 1.0. Four layout styles:
@@ -209,9 +209,9 @@ def layout_op(img, box, s, ink, accent):
     d.rectangle([x, y, x + w, y + hdr_h], fill=ink)
     knock = Image.new("L", img.size, 0)
     kd = ImageDraw.Draw(knock)
-    hf = fit_font(d, "FIELD ORDER  //  FFT", CONDENSED, w * 0.8, hdr_h * 0.56, 0.2)
-    _, hh, _ = text_size(d, "FIELD ORDER  //  FFT", hf, int(hf.size * 0.2))
-    draw_text_centered(kd, cx, y + (hdr_h - hh) / 2, "FIELD ORDER  //  FFT", hf, 255, spacing=int(hf.size * 0.2))
+    hf = fit_font(d, "FIELD ORDER  //  FF", CONDENSED, w * 0.8, hdr_h * 0.56, 0.2)
+    _, hh, _ = text_size(d, "FIELD ORDER  //  FF", hf, int(hf.size * 0.2))
+    draw_text_centered(kd, cx, y + (hdr_h - hh) / 2, "FIELD ORDER  //  FF", hf, 255, spacing=int(hf.size * 0.2))
     img.putalpha(ImageChops.subtract(img.getchannel("A"), knock))
     d = ImageDraw.Draw(img)
     lines = s["lines"]

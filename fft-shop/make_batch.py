@@ -1,4 +1,4 @@
-"""Make a batch of new FFT designs and (optionally) add them to Printify as drafts.
+"""Make a batch of new Field Force Supply Company designs and (optionally) add them to Printify as drafts.
 
     python make_batch.py --count 2                 # render only, into out/<date>/
     python make_batch.py --count 2 --upload        # render + create Printify drafts
@@ -120,7 +120,7 @@ def build(slogan: dict, product: str, outdir: Path, api: Printify | None, varian
         ids = [v["id"] for v in variants if v["options"].get("color") in g["colors"]]
         if not ids:
             continue
-        up = api.upload_png(str(f), f"fft-{slogan['id']}-{f.name}")
+        up = api.upload_png(str(f), f"ffsc-{slogan['id']}-{f.name}")
         print_areas.append({"variant_ids": ids, "placeholders": [
             {"position": cfg["position"], "images": [{"id": up["id"], "x": 0.5, "y": 0.5, "scale": 1, "angle": 0}]}]})
         enabled += ids
@@ -130,16 +130,16 @@ def build(slogan: dict, product: str, outdir: Path, api: Printify | None, varian
     default_id = next((v["id"] for v in cands if v["options"].get("size") == "M"), cands[0]["id"] if cands else None)
     name = title_case(slogan["lines"])
     body = {
-        "title": f"{name} {cfg['name']} | FFT Military Collection",
+        "title": f"{name} {cfg['name']} | Field Force Supply Company",
         "description": f"<p><strong>{name}.</strong> {slogan['sub'].capitalize()}.</p>" + DESCRIPTIONS[product]
-                       + "<p><em>FFT is an independent brand and is not affiliated with or endorsed by the "
+                       + "<p><em>Field Force Supply Company is an independent, veteran-owned brand and is not affiliated with or endorsed by the "
                          "U.S. Department of Defense or any branch of the U.S. Armed Forces.</em></p>",
         "blueprint_id": cfg["blueprint_id"],
         "print_provider_id": cfg["print_provider_id"],
         "variants": [{"id": i, "price": cfg["price_cents"], "is_enabled": True, "is_default": i == default_id}
                      for i in enabled],
         "print_areas": print_areas,
-        "tags": ["FFT", "military", cfg["name"]] + AUDIENCE_TAGS.get(slogan["audience"], []),
+        "tags": ["Field Force Supply Company", "military", cfg["name"]] + AUDIENCE_TAGS.get(slogan["audience"], []),
     }
     prod = api.create_product(body)
     # make sure every variant clears the minimum profit over Printify's cost

@@ -1,9 +1,11 @@
-"""FFT house style: matches the original published FFT tees.
+"""Field Force Supply Company house style.
 
-Front: arrowhead + FFT logo with the MOS code under it, on the left chest.
+Front: the FF logo (spearhead over FF) with a large job code under it, on the left chest.
 Back:  slogan in Barlow Condensed ExtraBold, job title under it in wide tracking.
-Measurements come from the original 1536x2048 art (brand/source/), expressed as
-fractions of the canvas so they scale to any print area.
+Garment placements come from the original 1536x2048 tee art, expressed as fractions
+of the canvas so they scale to any print area. The chest mark's own proportions come
+from the approved 0481 chest print (Drive: Field Force Supply Company > Product Images >
+New Art Style > 0481 chest print.png).
 """
 from __future__ import annotations
 
@@ -13,7 +15,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 FONT_HEAVY = ROOT / "fonts" / "barlow-condensed-800.ttf"
-LOGO_MASK = Image.open(ROOT / "brand" / "logo-mask.png").convert("L")  # arrowhead + FFT
+# Approved FF logo (Drive: Product Images > Logos > "Field Force logo - white.png"), alpha only
+LOGO_MASK = Image.open(ROOT / "brand" / "ff-logo-mask.png").convert("L")
+LOGO_AR = LOGO_MASK.height / LOGO_MASK.width   # ~1.634
 
 DARK = {"logo": "#CDBB91", "text": "#E6E0D0"}   # on Black, Navy, greens, Charcoal, Brown
 LIGHT = {"logo": "#111111", "text": "#111111"}  # on Sand, Sport Grey, Khaki, Stone
@@ -72,13 +76,24 @@ def paste_logo(img, x, y, width, color):
     return h
 
 
-def chest_block(img, cx, top, logo_w, mos, color):
-    """Logo with MOS code under it, centered on cx. Same proportions as the original."""
+# Chest mark proportions, measured on the approved 0481 chest print (logo 814px wide):
+# gap logo -> code 80px, code cap height 360px, code about 1.12x the logo's width.
+CODE_GAP, CODE_CAP, CODE_TRACK = 0.098, 0.442, 0.03
+# Call sites pass `size` = the width the old logo had at that spot. The new mark is drawn
+# as tall as the old one was there, so placement on every garment stays the same.
+_OLD_LOGO_AR, _OLD_CODE = 1.4576, (66 + 59) / 417
+
+
+def chest_block(img, cx, top, size, mos, color):
+    """FF logo with the job code under it, centered on cx (approved FF chest mark)."""
+    if mos:
+        logo_w = size * (_OLD_LOGO_AR + _OLD_CODE) / (LOGO_AR + CODE_GAP + CODE_CAP)
+    else:
+        logo_w = size * _OLD_LOGO_AR / LOGO_AR
     h = paste_logo(img, cx - logo_w / 2, top, logo_w, color)
     if mos:
-        # original: logo 417 wide, 66px gap, MOS cap 59px
-        k = logo_w / 417
-        tracked_text(img, cx, top + h + 66 * k, mos, 59 * k, color, 0.10)
+        tracked_text(img, cx, top + h + CODE_GAP * logo_w, mos, CODE_CAP * logo_w, color, CODE_TRACK,
+                     max_w=1.2 * logo_w)
 
 
 def back_block(img, cx, top, cap, lines, sub, color, max_w):

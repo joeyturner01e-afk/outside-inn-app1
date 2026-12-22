@@ -30,7 +30,7 @@ class Printify:
             req = urllib.request.Request(
                 API + path, data=data, method=method,
                 headers={"Authorization": f"Bearer {self.token}", "Content-Type": "application/json",
-                         "User-Agent": "fft-shop/1.0"})
+                         "User-Agent": "ffsc-shop/1.0"})
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
                     raw = r.read()

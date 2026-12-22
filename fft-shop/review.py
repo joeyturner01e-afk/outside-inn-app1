@@ -25,7 +25,7 @@ AUD = {"veterans": "Veterans & active duty", "families": "Military families", "f
 
 
 def fetch_img(url: str, dest: Path, width: int = 640) -> None:
-    req = urllib.request.Request(url, headers={"User-Agent": "fft-shop/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "ffsc-shop/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         im = Image.open(io.BytesIO(r.read())).convert("RGB")
     im.thumbnail((width, width))
@@ -46,10 +46,10 @@ def main():
         if e.get("line") == "mos":
             d = MOS[e["mos"]]
             s = {"lines": [f'{e["mos"]} \u00b7'] + d["lines"], "sub": d["job"]}
-            e = {**e, "slogan_id": e["mos"], "audience": "FFT house style \u00b7 MOS"}
+            e = {**e, "slogan_id": e["mos"], "audience": "House style \u00b7 MOS"}
         elif e.get("line") == "logo":
             s = {"lines": ["Logo collection"], "sub": "FIELD FORCE APPAREL"}
-            e = {**e, "slogan_id": "logo", "audience": "FFT house style \u00b7 logo only"}
+            e = {**e, "slogan_id": "logo", "audience": "House style \u00b7 logo only"}
         else:
             s = SLOGANS.get(e["slogan_id"], {"lines": [e["slogan_id"]], "sub": ""})
             e = {**e, "audience": "earlier style (not your house look)"}
@@ -91,7 +91,7 @@ def main():
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FFT design review</title>
+<title>Field Force Supply Company design review</title>
 <meta name="claude:search" content="A review board for new military-themed apparel designs, showing product mockups of tees, hoodies, sweatpants and caps grouped by slogan, with price, profit per item, garment colors and draft status. It looks like a field-issue catalog in olive drab and tan with stencil lettering.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -129,8 +129,8 @@ h2{font:400 clamp(24px,3.4vw,32px)/1.1 'Black Ops One',Impact,sans-serif;margin:
 code{font-size:14px;overflow-wrap:anywhere}
 </style></head><body>
 <header><div class="w">
-<h1>FFT design review</h1>
-<p>New FFT designs in your house style: logo and MOS code on the chest, slogan on the back. They are set up in Printify as drafts. Nothing here is live in the Shopify store until you approve it.</p>
+<h1>Field Force Supply Company design review</h1>
+<p>New Field Force Supply Company designs in your house style: logo and MOS code on the chest, slogan on the back. They are set up in Printify as drafts. Nothing here is live in the Shopify store until you approve it.</p>
 <div class="stats"><div><b>__S__</b><span>designs</span></div><div><b>__N__</b><span>products</span></div><div><b>__D__</b><span>waiting for approval</span></div></div>
 </div></header>
 <main><div class="w">
