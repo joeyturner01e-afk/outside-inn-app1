@@ -1,11 +1,11 @@
-"""Create FFT house-style products in Printify as unpublished drafts.
+"""Create Field Force Supply Company house-style products in Printify as unpublished drafts.
 
     python make_mos.py --count 2          # next 2 unused MOS designs (tee, hoodie, sweatpants, cap, 2 tanks each)
     python make_mos.py --mos 0331         # one specific MOS
     python make_mos.py --logo-line        # the logo-only collection (run once)
     add --dry-run to render art into out/ without touching Printify
 
-Style matches the original published FFT tees (see house.py). Prices follow the
+Style matches the live products (see house.py). Prices follow the
 shop's existing rule: Printify cost + 25%, per size. Nothing is published.
 """
 from __future__ import annotations
@@ -21,12 +21,13 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
 import house  # noqa: E402
+import tm_check  # noqa: E402
 from printify import Printify, PrintifyError  # noqa: E402
 
 DATA = ROOT / "data"
 REF = json.loads((DATA / "house_reference.json").read_text())
 CATALOG = DATA / "catalog.json"
-MARKUP = 1.25  # existing FFT tees were cost x 1.25; still used for hoodies, pants, caps
+MARKUP = 1.25  # existing tees were cost x 1.25; still used for hoodies, pants, caps
 TEE_PROFIT = 900  # tees: cost + $9, rounded up to .99 (S-XL = $24.99)
 
 
@@ -61,7 +62,7 @@ SERIES_WTANK = ["Solid Black", "Solid Midnight Navy", "Solid Military Green", "H
 LOGO_TEE_COLORS = ["Black", "Military Green", "Navy", "Sand", "Sport Grey"]
 LOGO_HOODIE_COLORS = ["Black", "Military Green", "Navy", "Sand", "Charcoal"]
 
-DISCLAIMER = ("<p><em>FFT is an independent, veteran-owned brand. Not affiliated with or endorsed by the "
+DISCLAIMER = ("<p><em>Field Force Supply Company is an independent, veteran-owned brand. Not affiliated with or endorsed by the "
               "U.S. Department of Defense or any branch of the U.S. Armed Forces.</em></p>")
 DESC = {
     "tee": REF["tee_description"],
@@ -75,7 +76,7 @@ DESC = {
              "and hot days. Printed and shipped from the USA.</p>",
     "cap": "<p>Classic low-profile dad cap, 100% cotton twill, embroidered. Adjustable strap; one size fits most.</p>",
 }
-BASE_TAGS = ["FFT", "Field Force Apparel", "military", "veteran owned", "USMC MOS", "Unisex"]
+BASE_TAGS = ["Field Force Supply Company", "military", "veteran owned", "USMC MOS", "Unisex"]
 
 
 def load_catalog():
@@ -174,8 +175,8 @@ class Builder:
 def mos_titles(d):
     name = d.get("name") or title_case(d["lines"]).replace(".", "")
     m = d["mos"]
-    return [f"FFT {name} Tee - {m}", f"FFT {name} Hoodie - {m}", f"FFT {m} Sweatpants", f"FFT {m} Dad Cap",
-            f"FFT {name} Tank - {m}", f"FFT {name} Women's Racerback Tank - {m}"]
+    return [f"{name} Tee - {m}", f"{name} Hoodie - {m}", f"{m} Sweatpants", f"{m} Dad Cap",
+            f"{name} Tank - {m}", f"{name} Women's Racerback Tank - {m}"]
 
 
 def mos_products(b: Builder, d: dict, skip=()):
@@ -183,21 +184,21 @@ def mos_products(b: Builder, d: dict, skip=()):
     name = d.get("name") or title_case(lines).replace(".", "")
     tags = BASE_TAGS + [f"MOS {mos}", job.title()]
     out = []
-    out.append(b.create("tee", TEE, f"FFT {name} Tee - {mos}",
+    out.append(b.create("tee", TEE, f"{name} Tee - {mos}",
                         [([c], {"front": (house.tee_front(mos, c), house.TEE_SCALE),
                                 "back": (house.tee_back(lines, job, c), house.TEE_SCALE)}) for c in SERIES_TEE],
                         ["Men's Clothing", "T-shirts", "Women's Clothing", "Regular fit", "Crew neck"] + tags, neck=True))
-    out.append(b.create("hoodie", HOODIE, f"FFT {name} Hoodie - {mos}",
+    out.append(b.create("hoodie", HOODIE, f"{name} Hoodie - {mos}",
                         [([c], {"front": (house.hoodie_front(mos, c), 1),
                                 "back": (house.hoodie_back(lines, job, c), 1)}) for c in SERIES_HOODIE],
                         ["Hoodies", "Sweatshirts"] + tags))
     if "pants" not in skip:
         pant_groups = [([c], {"left_leg_front": (house.leg_logo(mos, c), 1)}) for c in PANTS_COLORS]
-        out.append(b.create("pants", PANTS, f"FFT {mos} Sweatpants", pant_groups, ["Sweatpants", "Joggers"] + tags))
+        out.append(b.create("pants", PANTS, f"{mos} Sweatpants", pant_groups, ["Sweatpants", "Joggers"] + tags))
     if "cap" not in skip:
         # front logo only: side-stitched MOS added a second embroidery location (+$12.88 cost)
         cap_groups = [([c], {"front": (house.hat_front(c, mos), 1)}) for c in CAP_COLORS]
-        out.append(b.create("cap", CAP, f"FFT {mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
+        out.append(b.create("cap", CAP, f"{mos} Dad Cap", cap_groups, ["Hats", "Dad hats", "Embroidery"] + tags))
     out += mos_tanks(b, d)
     return out
 
@@ -207,11 +208,11 @@ def mos_tanks(b: Builder, d: dict):
     name = d.get("name") or title_case(lines).replace(".", "")
     tags = BASE_TAGS + [f"MOS {mos}", job.title(), "Tank tops"]
     return [
-        b.create("tank", TANK, f"FFT {name} Tank - {mos}",
+        b.create("tank", TANK, f"{name} Tank - {mos}",
                  [([c], {"front": (house.tank_front(mos, c, TANK_SIZE), 1),
                          "back": (house.tank_back(lines, job, c, TANK_SIZE), 1)}) for c in SERIES_TANK],
                  ["Men's Clothing"] + tags),
-        b.create("tank", WTANK, f"FFT {name} Women's Racerback Tank - {mos}",
+        b.create("tank", WTANK, f"{name} Women's Racerback Tank - {mos}",
                  [([c], {"front": (house.tank_front(mos, c, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
                          "back": (house.tank_back(lines, job, c, WTANK_BACK, top_frac=0.2, cap=330, width_frac=0.62), 1)})
                   for c in SERIES_WTANK],
@@ -222,11 +223,11 @@ def mos_tanks(b: Builder, d: dict):
 def logo_tanks(b: Builder):
     tags = BASE_TAGS + ["logo", "Tank tops"]
     return [
-        b.create("tank", TANK, "FFT Logo Tank - Field Force Apparel",
+        b.create("tank", TANK, "Logo Tank - Field Force Supply Co.",
                  [([c], {"front": (house.tank_front(None, c, TANK_SIZE), 1),
                          "back": (house.tank_back_logo(c, TANK_SIZE), 1)}) for c in LOGO_TANK_COLORS],
                  ["Men's Clothing"] + tags),
-        b.create("tank", WTANK, "FFT Logo Women's Racerback Tank - Field Force Apparel",
+        b.create("tank", WTANK, "Logo Women's Racerback Tank - Field Force Supply Co.",
                  [([c], {"front": (house.tank_front(None, c, WTANK_FRONT, logo_w=760, cx_off=600, top_frac=0.0), 1),
                          "back": (house.tank_back_logo(c, WTANK_BACK, top_frac=0.2, height_frac=0.36), 1)})
                   for c in LOGO_WTANK_COLORS], ["Women's Clothing"] + tags),
@@ -236,17 +237,17 @@ def logo_tanks(b: Builder):
 def logo_line(b: Builder):
     tags = BASE_TAGS + ["logo"]
     out = []
-    out.append(b.create("tee", TEE, "FFT Logo Tee - Field Force Apparel",
+    out.append(b.create("tee", TEE, "Logo Tee - Field Force Supply Co.",
                         [([c], {"front": (house.tee_front(None, c), house.TEE_SCALE),
                                 "back": (house.tee_back_logo(c), house.TEE_SCALE)}) for c in LOGO_TEE_COLORS],
                         ["Men's Clothing", "T-shirts", "Women's Clothing", "Regular fit", "Crew neck"] + tags, neck=True))
-    out.append(b.create("hoodie", HOODIE, "FFT Logo Hoodie - Field Force Apparel",
+    out.append(b.create("hoodie", HOODIE, "Logo Hoodie - Field Force Supply Co.",
                         [([c], {"front": (house.hoodie_front(None, c), 1), "back": (house.hoodie_back_logo(c), 1)})
                          for c in LOGO_HOODIE_COLORS], ["Hoodies", "Sweatshirts"] + tags))
-    out.append(b.create("pants", PANTS, "FFT Logo Sweatpants",
+    out.append(b.create("pants", PANTS, "Logo Sweatpants",
                         [([c], {"left_leg_front": (house.leg_logo(None, c), 1)}) for c in PANTS_COLORS],
                         ["Sweatpants", "Joggers"] + tags))
-    out.append(b.create("cap", CAP, "FFT Logo Dad Cap",
+    out.append(b.create("cap", CAP, "Logo Dad Cap",
                         [([c], {"front": (house.hat_front(c), 1)}) for c in CAP_COLORS],
                         ["Hats", "Dad hats", "Embroidery"] + tags))
     return out
@@ -299,6 +300,11 @@ def main():
             catalog.append({"line": "logo", "date": today, "products": prods})
             save_catalog(catalog)
     for d in todo:
+        ok, why = tm_check.allowed(" ".join(d["lines"]))
+        if not ok and not a.dry_run:
+            print(f"MOS {d['mos']}: SKIPPED by trademark check ({why}). Change the slogan, or have a person "
+                  f"approve it in data/tm_overrides.json after a USPTO search.")
+            continue
         print(f"MOS {d['mos']}: {' '.join(d['lines'])} / {d['job']}")
         b = Builder(api, ROOT / "out" / today / d["mos"], existing)
         prods = mos_products(b, d)

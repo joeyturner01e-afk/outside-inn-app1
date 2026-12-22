@@ -1,6 +1,6 @@
-"""FFT house style: matches the original published FFT tees.
+"""Field Force Supply Company house style (matches the live products).
 
-Front: arrowhead + FFT logo with the MOS code under it, on the left chest.
+Front: spearhead with "FF" under it with the MOS code under it, on the left chest.
 Back:  slogan in Barlow Condensed ExtraBold, job title under it in wide tracking.
 Measurements come from the original 1536x2048 art (brand/source/), expressed as
 fractions of the canvas so they scale to any print area.
@@ -13,7 +13,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 FONT_HEAVY = ROOT / "fonts" / "barlow-condensed-800.ttf"
-LOGO_MASK = Image.open(ROOT / "brand" / "logo-mask.png").convert("L")  # arrowhead + FFT
+LOGO_MASK = Image.open(ROOT / "brand" / "logo-mask-ff.png").convert("L")  # spearhead + FF (owner's choice, 2026-12-22)
+TAGLINE = "FIELD FORCE SUPPLY CO."
 
 DARK = {"logo": "#CDBB91", "text": "#E6E0D0"}   # on Black, Navy, greens, Charcoal, Brown
 LIGHT = {"logo": "#111111", "text": "#111111"}  # on Sand, Sport Grey, Khaki, Stone
@@ -109,7 +110,7 @@ def tee_back(lines, sub, color):
     return img
 
 
-def tee_back_logo(color, tagline="FIELD FORCE APPAREL"):
+def tee_back_logo(color, tagline=TAGLINE):
     W, H = TEE_ART
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     lw = W * 0.40
@@ -139,7 +140,7 @@ def hoodie_back_logo(color, size=(3033, 2528)):
     img = Image.new("RGBA", size, (0, 0, 0, 0))
     lw = H * 0.62 * LOGO_MASK.width / LOGO_MASK.height
     h = paste_logo(img, W / 2 - lw / 2, H * 0.05, lw, inks(color)["logo"])
-    tracked_text(img, W / 2, H * 0.05 + h + H * 0.06, "FIELD FORCE APPAREL", H * 0.055, inks(color)["text"], 0.44, W * 0.8)
+    tracked_text(img, W / 2, H * 0.05 + h + H * 0.06, TAGLINE, H * 0.055, inks(color)["text"], 0.44, W * 0.8)
     return img
 
 
@@ -195,5 +196,5 @@ def tank_back_logo(color, size, top_frac=0.10, height_frac=0.42):
     lh = H * height_frac
     lw = lh * LOGO_MASK.width / LOGO_MASK.height
     h = paste_logo(img, W / 2 - lw / 2, H * top_frac, lw, inks(color)["logo"])
-    tracked_text(img, W / 2, H * top_frac + h + H * 0.04, "FIELD FORCE APPAREL", H * 0.03, inks(color)["text"], 0.44, W * 0.8)
+    tracked_text(img, W / 2, H * top_frac + h + H * 0.04, TAGLINE, H * 0.03, inks(color)["text"], 0.44, W * 0.8)
     return img

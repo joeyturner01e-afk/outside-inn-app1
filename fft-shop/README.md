@@ -1,6 +1,6 @@
-# FFT design studio
+# Field Force Supply Company design studio
 
-Generates military-themed apparel designs and adds them to the FFT Printify shop
+Generates military-themed apparel designs and adds them to the Field Force Supply Company Printify shop
 (linked to Shopify) as **unpublished drafts** for the owner to approve.
 
 | File | What it does |
@@ -9,9 +9,10 @@ Generates military-themed apparel designs and adds them to the FFT Printify shop
 | `data/slogans.json` | Slogan bank. Add new ones here; each is used once |
 | `data/catalog.json` | Every design already made, with its Printify product ids |
 | `designs.py` | Renders print-ready PNGs (stencil, patch, dog tag, field order layouts; hats; leg prints) |
-| `house.py` | **FFT house style** (matches the published tees): logo + MOS on the chest, slogan + job title on the back |
+| `house.py` | **House style** (matches the live products): logo + MOS on the chest, slogan + job title on the back |
 | `make_mos.py` | **Main script.** Next unused MOS designs from `data/mos_designs.json` -> tee, hoodie, sweatpants, cap drafts; `--logo-line` for logo-only products |
-| `brand/` | `logo-mask.png` (FFT arrowhead logo, high-res) and the original art it was taken from |
+| `brand/` | `logo-mask-ff.png` (spearhead with FF under it: the current logo), old `logo-mask.png` (FFT, retired) |
+| `tm_check.py` | **Trademark screen.** Blocklist of protected military phrases + live USPTO search for every slogan; `make_mos.py` skips anything not CLEAR |
 | `data/mos_designs.json` | MOS design bank: code, two-line slogan, job title, tee color |
 | `make_batch.py` | Older generic style (stencil/patch layouts); not the house look |
 | `review.py` | Builds `review/` (page of Printify mockups) to publish for approval |
@@ -23,20 +24,25 @@ PRINTIFY_SHOP_ID=29316753 python make_mos.py --count 2             # create draf
 PRINTIFY_SHOP_ID=29316753 python review.py                          # rebuild review/
 ```
 
-## House style (matches the published FFT tees)
+## House style
 
 | | |
 |---|---|
 | Tee | Gildan 5000 (blueprint 6), Printify Choice (99), one garment color per design |
 | Hoodie / sweatpants / cap | Gildan 18500 (77) / Gildan 18200 (1398) / Yupoong dad cap (1447), all Printify Choice |
-| Front | Arrowhead + FFT logo, MOS code under it, left chest. Tan #CDBB91 on dark, #111111 on light garments |
+| Front | Spearhead with FF under it, MOS code under it, left chest. Tan #CDBB91 on dark, #111111 on light garments |
 | Back | Two-line slogan in Barlow Condensed ExtraBold, job title in wide tracking. Cream #E6E0D0 on dark |
-| Titles | `FFT <Slogan> Tee - <MOS>`, `FFT <Slogan> Hoodie - <MOS>`, `FFT <MOS> Sweatpants`, `FFT <MOS> Dad Cap` |
+| Titles | `<Slogan> Tee - <MOS>`, `<Slogan> Hoodie - <MOS>`, `<MOS> Sweatpants`, `<MOS> Dad Cap` (never "FFT" or "Tactical") |
+| Brand | Tag `Field Force Supply Company`; back taglines read FIELD FORCE SUPPLY CO. |
 | Price | Tees: cost + $9 rounded up to .99 ($24.99 S-XL). Hoodies, sweatpants, caps: cost x 1.25 |
 | Tanks | Gildan 5200 unisex (880) and Next Level 1533 women's racerback (18), Printify Choice; same chest logo + back slogan, priced like tees |
 | Caps | One embroidery location only (front): logo, with the MOS code under it on MOS caps |
 
 ## Rules
+
+- Run `python tm_check.py` after adding slogans. BLOCK = a live USPTO mark for clothing/retail matches;
+  REVIEW = a live mark contains the phrase. Both are skipped unless a person approves them in
+  `data/tm_overrides.json` after their own search. CLEAR is a screen, not legal clearance.
 
 - MOS codes and job titles only; no official branch names, seals, Eagle Globe and Anchor,
   rank or unit emblems, or trademarked service slogans ("Semper Fi", "Oorah", etc.).

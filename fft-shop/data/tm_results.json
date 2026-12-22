@@ -1,0 +1,3181 @@
+{
+ "EMBRACE THE SUCK": {
+  "phrase": "EMBRACE THE SUCK",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KING OF BATTLE": {
+  "phrase": "KING OF BATTLE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF IT SHIPS, WE PLANNED IT": {
+  "phrase": "IF IT SHIPS, WE PLANNED IT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NOTHING MOVES UNTIL WE SAY SO": {
+  "phrase": "NOTHING MOVES UNTIL WE SAY SO",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "STEEL ON TARGET": {
+  "phrase": "STEEL ON TARGET",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "GUNS UP": {
+  "phrase": "GUNS UP",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: GUNS UP (serial 85536684)",
+  "marks": [
+   {
+    "serial": "86265990",
+    "wordmark": "GUNS UP!",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Sony Computer Entertainment America LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "85536684",
+    "wordmark": "GUNS UP",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Texas Tech University System (institution of higher learning; TEXAS, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "INDIRECT AND PROUD": {
+  "phrase": "INDIRECT AND PROUD",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO COMM NO BOMB": {
+  "phrase": "NO COMM NO BOMB",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "BUILD IT. BREACH IT.": {
+  "phrase": "BUILD IT. BREACH IT.",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IT'S ON BACKORDER": {
+  "phrase": "IT'S ON BACKORDER",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SEEN BY NO ONE": {
+  "phrase": "SEEN BY NO ONE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIRE AND FORGET": {
+  "phrase": "FIRE AND FORGET",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: FIRE AND FORGET (serial 88932176)",
+  "marks": [
+   {
+    "serial": "88932176",
+    "wordmark": "FIRE AND FORGET",
+    "classes": [
+     "IC 011"
+    ],
+    "owner": "Vulcan Grills, LLC (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "CALL IT IN": {
+  "phrase": "CALL IT IN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SHIP TO SHORE": {
+  "phrase": "SHIP TO SHORE",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: FROM SHIP TO SHORE (serial 97333379)",
+  "marks": [
+   {
+    "serial": "97333379",
+    "wordmark": "FROM SHIP TO SHORE",
+    "classes": [
+     "IC 029"
+    ],
+    "owner": "Mark Foods, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "YOUR RIFLE WORKS": {
+  "phrase": "YOUR RIFLE WORKS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF IT ROLLS WE FIX IT": {
+  "phrase": "IF IT ROLLS WE FIX IT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "THE CONVOY DOESN'T WAIT": {
+  "phrase": "THE CONVOY DOESN'T WAIT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SLOW DOWN": {
+  "phrase": "SLOW DOWN",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: SLOW DOWN, DOG! (serial 78857575)",
+  "marks": [
+   {
+    "serial": "87951137",
+    "wordmark": "SLOW DOWN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "New Fortune CO., LTD. (LIMITED LIABILITY COMPANY; CHINA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "98186009",
+    "wordmark": "SLOW DOWN",
+    "classes": [
+     "IC 018"
+    ],
+    "owner": "Weitian Zhuang (INDIVIDUAL; CHINA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "90135915",
+    "wordmark": "SLOW DOWN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Tony Ciavarro (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "86530008",
+    "wordmark": "SLOW DOWN BROWN",
+    "classes": [
+     "IC 032"
+    ],
+    "owner": "Twister Creek, LLC (LIMITED LIABILITY COMPANY; ALASKA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "88426355",
+    "wordmark": "SLOW DOWN PLEASE!",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Hill, Charles H. (SOLE PROPRIETORSHIP; TEXAS, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "98776223",
+    "wordmark": "SLOW DOWN CREATIVE",
+    "classes": [
+     "IC 035",
+     "IC 042"
+    ],
+    "owner": "Slow Down Creative LLC (LIMITED LIABILITY COMPANY; Minnesota, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "90733261",
+    "wordmark": "SLOW DOWN MAN!",
+    "classes": [
+     "IC 019"
+    ],
+    "owner": "P&P Imports, LLC (LIMITED LIABILITY COMPANY; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "50059985",
+    "wordmark": "SLOW DOWN DUDE",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Andrew I Hughes (INDIVIDUAL; USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   },
+   {
+    "serial": "78857575",
+    "wordmark": "SLOW DOWN, DOG!",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Lazy Dog Island Outfitters and Outdoor Adventure Company, LLC (LIMITED LIABILITY COMPANY; FLORIDA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "50160598",
+    "wordmark": "SLOW DOWN TIME",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Lotime, Inc. (CORPORATION; Florida, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "RUN TOWARD THE FIRE": {
+  "phrase": "RUN TOWARD THE FIRE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WE KNOW": {
+  "phrase": "WE KNOW",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: WE KNOW HOW (serial 87098649)",
+  "marks": [
+   {
+    "serial": "75457508",
+    "wordmark": "WE KNOW MEDICINE. WE KNOW INSURANCE.",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "DOCTORS' COMPANY, THE (INTER-INSURANCE EXCHANGE; CALIFORNIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "98039650",
+    "wordmark": "WE KNOW YOU WE KNOW CANCER WE KNOW YOUR CANCER",
+    "classes": [
+     "IC 044"
+    ],
+    "owner": "Catholic Health Services of Long Island, Inc. (not-for-profit corporation; NEW YORK, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "76198362",
+    "wordmark": "WE KNOW PEOPLE",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Acloche LLC (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "85036975",
+    "wordmark": "WE KNOW COLD",
+    "classes": [
+     "IC 030"
+    ],
+    "owner": "Vermont Coffee Company, LLC (LIMITED LIABILITY COMPANY; VERMONT, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "77079937",
+    "wordmark": "WE KNOW HOW",
+    "classes": [
+     "IC 037"
+    ],
+    "owner": "The Posillico Group (LIMITED LIABILITY COMPANY; NEW YORK, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "77084519",
+    "wordmark": "WE KNOW ENERGY",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "Bracewell & Giuliani LLP (LIMITED LIABILITY PARTNERSHIP; TEXAS, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "77552041",
+    "wordmark": "WE KNOW PATIENTS",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Patient Engagement Advisors, LLC (LIMITED LIABILITY COMPANY; MISSOURI, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "90054141",
+    "wordmark": "WE KNOW SLEEP",
+    "classes": [
+     "IC 005",
+     "IC 020"
+    ],
+    "owner": "Pinetales LLC (LIMITED LIABILITY COMPANY; ARIZONA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98385537",
+    "wordmark": "WE KNOW ACCREDITATION",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Virtual Atlantic, Inc. (CORPORATION; MARYLAND, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88464722",
+    "wordmark": "WE KNOW ITALIAN",
+    "classes": [
+     "IC 030"
+    ],
+    "owner": "Vermont Coffee Company, LLC (LIMITED LIABILITY COMPANY; VERMONT, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "PAPERWORK WINS WARS": {
+  "phrase": "PAPERWORK WINS WARS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF YOU SEE ME RUNNING": {
+  "phrase": "IF YOU SEE ME RUNNING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WE ARM WHAT FLIES": {
+  "phrase": "WE ARM WHAT FLIES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EIGHT WHEELS DEEP": {
+  "phrase": "EIGHT WHEELS DEEP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PACKED WITH CARE": {
+  "phrase": "PACKED WITH CARE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "LEAD FROM THE FRONT": {
+  "phrase": "LEAD FROM THE FRONT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CHOW IS UP": {
+  "phrase": "CHOW IS UP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "LIGHTS ON": {
+  "phrase": "LIGHTS ON",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: LIGHTS ON (serial 88533910)",
+  "marks": [
+   {
+    "serial": "77163743",
+    "wordmark": "LIGHTS ON",
+    "classes": [
+     "(CANCELLED) IC 025",
+     "(CANCELLED) IC 041",
+     "IC 036"
+    ],
+    "owner": "LIGHTS OUT HOLDINGS, LLC (LIMITED LIABILITY COMPANY; CALIFORNIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "88081053",
+    "wordmark": "LIGHTS ON!",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "MicroGrants (CORPORATION; MINNESOTA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "88533910",
+    "wordmark": "LIGHTS ON",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Wilson, Gabriella (INDIVIDUAL; USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "88778766",
+    "wordmark": "LIGHTS ON EMPOWERMENT",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "LIGHTS ON EMPOWERMENT LLC (LIMITED LIABILITY COMPANY; NEW YORK, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98400024",
+    "wordmark": "LIGHTS ON ENERGY",
+    "classes": [
+     "IC 035",
+     "IC 041",
+     "IC 042"
+    ],
+    "owner": "American Petroleum Institute (CORPORATION; DISTRICT OF COLUMBIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88673543",
+    "wordmark": "ALL LIGHTS ON",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Fleece Performance Engineering, Inc. (CORPORATION; INDIANA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "98168228",
+    "wordmark": "LIGHTS ON LEARNING",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Kellie Henkel (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "77095400",
+    "wordmark": "LIGHTS ON NETWORK",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "CERNER INNOVATION, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "88439798",
+    "wordmark": "LIGHTS ON PROGRAM",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Akbar Cook (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98168238",
+    "wordmark": "LIGHTS ON LEARNING",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Kellie Henkel (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "MATH THAT HITS": {
+  "phrase": "MATH THAT HITS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "DATA IN ORDERS OUT": {
+  "phrase": "DATA IN ORDERS OUT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TRUST NO ONE VERIFY EVERYONE": {
+  "phrase": "TRUST NO ONE VERIFY EVERYONE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SEEN FROM ABOVE": {
+  "phrase": "SEEN FROM ABOVE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "I KNOW WHERE YOU ARE": {
+  "phrase": "I KNOW WHERE YOU ARE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KNOW THE ENEMY": {
+  "phrase": "KNOW THE ENEMY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "ONE SHOT ONE KILL": {
+  "phrase": "ONE SHOT ONE KILL",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: ONE SHOT ONE KILL (serial 86178170)",
+  "marks": [
+   {
+    "serial": "85971849",
+    "wordmark": "ONE SHOT ONE KILL",
+    "classes": [
+     "IC 008"
+    ],
+    "owner": "UNITED CUTLERY CORPORATION (CORPORATION; GEORGIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "86178170",
+    "wordmark": "ONE SHOT ONE KILL",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "OSOK LLC (LIMITED LIABILITY COMPANY; INDIANA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "86138455",
+    "wordmark": "ONE SHOT ONE KILL",
+    "classes": [
+     "IC 034"
+    ],
+    "owner": "Osok Lifestyle Inc. (CORPORATION; FLORIDA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "BREACH AND CLEAR": {
+  "phrase": "BREACH AND CLEAR",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TIP OF THE SPEAR": {
+  "phrase": "TIP OF THE SPEAR",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: KIDON (serial 88389490)",
+  "marks": [
+   {
+    "serial": "98228816",
+    "wordmark": "\u00b7 TIP OF THE SPEAR \u00b7 TIP OF THE SPEAR \u00b7 TIP OF THE SPEAR \u00b7 TIP OF THE SPEAR",
+    "classes": [
+     "IC 033"
+    ],
+    "owner": "Heritage Distilling Company, Inc. (CORPORATION; WASHINGTON, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88411160",
+    "wordmark": "TIP OF THE SPEAR",
+    "classes": [
+     "IC 013"
+    ],
+    "owner": "Precision Tactical, LLC (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "97417464",
+    "wordmark": "TIP OF THE SPEAR",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "Wildfire San Diego, Inc. (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98228823",
+    "wordmark": "TIP OF THE SPEAR",
+    "classes": [
+     "IC 033"
+    ],
+    "owner": "Heritage Distilling Company, Inc. (CORPORATION; WASHINGTON, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "50263593",
+    "wordmark": "TIP OF THE SPEAR",
+    "classes": [
+     "IC 001"
+    ],
+    "owner": "Gladiator Research LLC (LIMITED LIABILITY COMPANY; New York, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   },
+   {
+    "serial": "97503383",
+    "wordmark": "THE TIP OF THE SPEAR",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "Atlas Operations Group (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98050460",
+    "wordmark": "TIP OF THE SPEAR LANDMINE REMOVAL",
+    "classes": [
+     "IC 036",
+     "IC 037",
+     "IC 041"
+    ],
+    "owner": "Tip of the Spear Landmine Removal Inc. (CORPORATION; FLORIDA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87883023",
+    "wordmark": "ULTRAKNIGHT \"THE ULTRA TIP OF THE SPEAR\"",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Dangerous Deliverance (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "97479553",
+    "wordmark": "TIP OF THE SPEAR REAL ESTATE TEAM",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "Wildfire San Diego, Inc. (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87811359",
+    "wordmark": "HONORING AMERICANS SERVING AT THE \"TIP OF THE SPEAR\"",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "OSS Society (CORPORATION; VIRGINIA, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "TRACK IT. FIX IT.": {
+  "phrase": "TRACK IT. FIX IT.",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO ONE LEFT BEHIND": {
+  "phrase": "NO ONE LEFT BEHIND",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: NO-ONE LEFT BEHIND (serial 99478783)",
+  "marks": [
+   {
+    "serial": "99530233",
+    "wordmark": "NO ONE LEFT BEHIND",
+    "classes": [
+     "IC 014",
+     "IC 036"
+    ],
+    "owner": "CAL FIRE LOCAL 2881 (CORPORATION; California, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99478783",
+    "wordmark": "NO-ONE LEFT BEHIND",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "jacqueline Brantley (INDIVIDUAL; USA)",
+    "status": "FINAL REFUSAL - MAILED"
+   },
+   {
+    "serial": "86237923",
+    "wordmark": "NO ONE LEFT BEHIND",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "CDF Firefighters (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "99724255",
+    "wordmark": "NO ONE LEFT BEHIND",
+    "classes": [
+     "IC 041",
+     "IC 043",
+     "IC 044",
+     "IC 045"
+    ],
+    "owner": "CHS Recovery Partners, LLC (LIMITED LIABILITY COMPANY; New York, USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   },
+   {
+    "serial": "99492821",
+    "wordmark": "AMERICANS ALL NO ONE LEFT BEHIND",
+    "classes": [
+     "IC 009",
+     "IC 016",
+     "IC 025"
+    ],
+    "owner": "Trading & Consulting International, Inc. (CORPORATION; Ohio, USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   },
+   {
+    "serial": "86765655",
+    "wordmark": "NO ONE LEFT BEHIND KEEPING OUR PROMISE",
+    "classes": [
+     "IC 036",
+     "IC 045"
+    ],
+    "owner": "No One Left Behind, Inc. (non-profit corporation; VIRGINIA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "87188516",
+    "wordmark": "NO ONE LEFT BEHIND F.A.I.T.H. RIDERS 2 PETER 3:9 WWW.FAITHRIDERS.COM",
+    "classes": [
+     "IC 026",
+     "IC 045"
+    ],
+    "owner": "Faith Riders Motorcycle Ministry, Inc. (CORPORATION; FLORIDA, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "99054112",
+    "wordmark": "NEMO RESIDEO VT SOLUTION GROUPS",
+    "classes": [
+     "IC 013"
+    ],
+    "owner": "VT Solution Groups (LIMITED LIABILITY COMPANY; Texas, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "MOVE THE MISSION": {
+  "phrase": "MOVE THE MISSION",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PLAN THE FIGHT": {
+  "phrase": "PLAN THE FIGHT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SIGNAL FROM SPACE": {
+  "phrase": "SIGNAL FROM SPACE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "DID YOU TRY RESTARTING IT": {
+  "phrase": "DID YOU TRY RESTARTING IT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "THE NETWORK IS UP": {
+  "phrase": "THE NETWORK IS UP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE SYSTEMS UP": {
+  "phrase": "KEEP THE SYSTEMS UP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "UPTIME IS MISSION TIME": {
+  "phrase": "UPTIME IS MISSION TIME",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "LOCKED DOWN": {
+  "phrase": "LOCKED DOWN",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: LOCKED DOWN (serial 98145719)",
+  "marks": [
+   {
+    "serial": "97394077",
+    "wordmark": "LOCKED DOWN",
+    "classes": [
+     "IC 005"
+    ],
+    "owner": "Jirovec, Michael (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98145719",
+    "wordmark": "LOCKED DOWN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Ryan McNamara (INDIVIDUAL; AUSTRALIA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "COMMS ARE UP": {
+  "phrase": "COMMS ARE UP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "RAIN FROM AFAR": {
+  "phrase": "RAIN FROM AFAR",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WE SEE IT COMING": {
+  "phrase": "WE SEE IT COMING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIRE MISSION": {
+  "phrase": "FIRE MISSION",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: FIRE MISSION (serial 90728952)",
+  "marks": [
+   {
+    "serial": "90728952",
+    "wordmark": "FIRE MISSION",
+    "classes": [
+     "IC 025",
+     "IC 028"
+    ],
+    "owner": "Fire Mission Enterprises LLC (LIMITED LIABILITY COMPANY; OKLAHOMA, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE POWER ON": {
+  "phrase": "KEEP THE POWER ON",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "STAY FROSTY": {
+  "phrase": "STAY FROSTY",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: FROSTY BIRD STAY FROSTY (serial 90390049)",
+  "marks": [
+   {
+    "serial": "87816724",
+    "wordmark": "STAY FROSTY",
+    "classes": [
+     "IC 001"
+    ],
+    "owner": "VP Racing Fuels, Inc. (CORPORATION; TEXAS, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "88043531",
+    "wordmark": "STAY FROSTY",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Coolietime (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "98642085",
+    "wordmark": "STAY FROSTY ENTERPRISES",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Stay Frosty Enterprises, LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+    "status": "SUSPENDED PENDING ADMINISTRATIVE REVIEW"
+   },
+   {
+    "serial": "97315530",
+    "wordmark": "FOSTER STAY FROSTY",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Tamika Elizabeth Foster (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99120079",
+    "wordmark": "STAY FROSTY ENTERPRISES",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Stay Frosty Enterprises, LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+    "status": "SUSPENDED PENDING ADMINISTRATIVE REVIEW"
+   },
+   {
+    "serial": "99821976",
+    "wordmark": "STAY FROSTY ENTERPRISES",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Stay Frosty Enterprises, LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   },
+   {
+    "serial": "99821954",
+    "wordmark": "STAY FROSTY ENTERPRISES",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Stay Frosty Enterprises, LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+    "status": "PUBLICATION/ISSUE REVIEW COMPLETE"
+   },
+   {
+    "serial": "90390049",
+    "wordmark": "FROSTY BIRD STAY FROSTY",
+    "classes": [
+     "IC 011"
+    ],
+    "owner": "Vastly Fun, LLC (LIMITED LIABILITY COMPANY; FLORIDA, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "WATER. POWER. COLD AIR.": {
+  "phrase": "WATER. POWER. COLD AIR.",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO WATER NO WAR": {
+  "phrase": "NO WATER NO WAR",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WELD IT OR BUILD IT": {
+  "phrase": "WELD IT OR BUILD IT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF IT'S BROKE I FIX IT": {
+  "phrase": "IF IT'S BROKE I FIX IT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MOVE MOUNTAINS": {
+  "phrase": "MOVE MOUNTAINS",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: FAITH CAN MOVE MOUNTAINS. FOR EVERYTHING ELSE, THERE'S BD MOVERS (serial 78970982)",
+  "marks": [
+   {
+    "serial": "98571094",
+    "wordmark": "MOVE MOUNTAINS",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "MOVE MOUNTAINS, INC. (CORPORATION; Nevada, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97060069",
+    "wordmark": "MOVE MOUNTAINS",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "Good Dye Young, Inc. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "85379862",
+    "wordmark": "MOVE MOUNTAINS",
+    "classes": [
+     "IC 007"
+    ],
+    "owner": "Thor Global Enterprises Ltd. (CORPORATION; CANADA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "88394240",
+    "wordmark": "M MOVE MOUNTAINS",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Move Mountains, Inc. (CORPORATION; NEVADA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "97632257",
+    "wordmark": "WE MOVE MOUNTAINS",
+    "classes": [
+     "IC 036",
+     "IC 041"
+    ],
+    "owner": "SHE MOVES MOUNTAINS LLC (LIMITED LIABILITY COMPANY; WASHINGTON, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87001526",
+    "wordmark": "KID, YOU'LL MOVE MOUNTAINS!",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Dr. Seuss Enterprises, L.P. (LIMITED PARTNERSHIP; CALIFORNIA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "78521814",
+    "wordmark": "HELPING YOU MOVE MOUNTAINS",
+    "classes": [
+     "IC 040"
+    ],
+    "owner": "Philippi-Hagenbuch, Inc. (CORPORATION; ILLINOIS, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "99117691",
+    "wordmark": "MAKE WAVES, MOVE MOUNTAINS",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Boardriders IP Holdings, LLC (LIMITED LIABILITY COMPANY; California, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "78521790",
+    "wordmark": "HELPING YOU MOVE MOUNTAINS",
+    "classes": [
+     "IC 012"
+    ],
+    "owner": "Philippi-Hagenbuch, Inc. (CORPORATION; ILLINOIS, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "85436915",
+    "wordmark": "MOVE MOUNTAINS IN YOUR HOME",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Mustard Seed Interiors LLC (LIMITED LIABILITY COMPANY; PENNSYLVANIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "BIG IRON BIG JOBS": {
+  "phrase": "BIG IRON BIG JOBS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MEASURE TWICE": {
+  "phrase": "MEASURE TWICE",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: MEASURE TWICE (serial 50168476)",
+  "marks": [
+   {
+    "serial": "99324081",
+    "wordmark": "MEASURE TWICE",
+    "classes": [
+     "IC 016"
+    ],
+    "owner": "Fisher Pen Company (CORPORATION; Nevada, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97217735",
+    "wordmark": "MEASURE TWICE",
+    "classes": [
+     "IC 036",
+     "IC 041"
+    ],
+    "owner": "Measure Twice Money LLC (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "50168476",
+    "wordmark": "MEASURE TWICE",
+    "classes": [
+     "IC 035",
+     "IC 042"
+    ],
+    "owner": "Elk Spring Enterprises LLC (LIMITED LIABILITY COMPANY; Pennsylvania, USA)",
+    "status": "NEW APPLICATION - ASSIGNED TO EXAMINER"
+   },
+   {
+    "serial": "99858271",
+    "wordmark": "MEASURE TWICE RETIRE ONCE",
+    "classes": [
+     "IC 036",
+     "IC 041"
+    ],
+    "owner": "Christian Messemer (INDIVIDUAL; USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "FUEL THE FIGHT": {
+  "phrase": "FUEL THE FIGHT",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: SIDELINE LIVE. FUEL THE FIGHT. ELEVATE THE GAME. (serial 99869578)",
+  "marks": [
+   {
+    "serial": "99869578",
+    "wordmark": "SIDELINE LIVE. FUEL THE FIGHT. ELEVATE THE GAME.",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Stepp Sports Group LLC (LIMITED LIABILITY COMPANY; Indiana, USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "FIGHT ON THE WIRE": {
+  "phrase": "FIGHT ON THE WIRE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WIN THE NARRATIVE": {
+  "phrase": "WIN THE NARRATIVE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "OWN THE NETWORK": {
+  "phrase": "OWN THE NETWORK",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: OWN THE NETWORK (serial 88713378)",
+  "marks": [
+   {
+    "serial": "88713378",
+    "wordmark": "OWN THE NETWORK",
+    "classes": [
+     "IC 009",
+     "IC 042"
+    ],
+    "owner": "Auvik Networks Inc. (CORPORATION; CANADA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE BIG GUNS UP": {
+  "phrase": "KEEP THE BIG GUNS UP",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KEEP THEM SWIMMING": {
+  "phrase": "KEEP THEM SWIMMING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE STEEL ROLLING": {
+  "phrase": "KEEP THE STEEL ROLLING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EIGHT WHEELS ZERO EXCUSES": {
+  "phrase": "EIGHT WHEELS ZERO EXCUSES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MADE TO SPEC": {
+  "phrase": "MADE TO SPEC",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SEE IN THE DARK": {
+  "phrase": "SEE IN THE DARK",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EVERY WEAPON READY": {
+  "phrase": "EVERY WEAPON READY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO AMMO NO MISSION": {
+  "phrase": "NO AMMO NO MISSION",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "LISTEN CLOSELY": {
+  "phrase": "LISTEN CLOSELY",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: OTIKOS PUBLISHING HOUSE LLC (serial 50186471)",
+  "marks": [
+   {
+    "serial": "50186471",
+    "wordmark": "OTIKOS PUBLISHING HOUSE LLC",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Otikos Publishing House, LLC (LIMITED LIABILITY COMPANY; South Carolina, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "READ THE SPECTRUM": {
+  "phrase": "READ THE SPECTRUM",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "I HEARD THAT": {
+  "phrase": "I HEARD THAT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EYES IN THE SKY": {
+  "phrase": "EYES IN THE SKY",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: YOUR EYES IN THE SKY (serial 99252471)",
+  "marks": [
+   {
+    "serial": "99252471",
+    "wordmark": "YOUR EYES IN THE SKY",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Drone Fidelity, LLC (LIMITED LIABILITY COMPANY; Maryland, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "OWN THE SPECTRUM": {
+  "phrase": "OWN THE SPECTRUM",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: YOU OWNED THE NIGHT, NOW OWN THE SPECTRUM (serial 99449643)",
+  "marks": [
+   {
+    "serial": "99449643",
+    "wordmark": "YOU OWNED THE NIGHT, NOW OWN THE SPECTRUM",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Archaius Inc. (CORPORATION; Delaware, USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "RADIO CHECK": {
+  "phrase": "RADIO CHECK",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SOLDER AND SWEAT": {
+  "phrase": "SOLDER AND SWEAT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WITHIN TOLERANCE": {
+  "phrase": "WITHIN TOLERANCE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIX THE SIGNAL": {
+  "phrase": "FIX THE SIGNAL",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SIGN ON THE LINE": {
+  "phrase": "SIGN ON THE LINE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF IT'S HERE I KNOW WHERE": {
+  "phrase": "IF IT'S HERE I KNOW WHERE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PACKED TO SURVIVE": {
+  "phrase": "PACKED TO SURVIVE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "RIGHT GEAR RIGHT PLACE": {
+  "phrase": "RIGHT GEAR RIGHT PLACE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO PAY NO WAY": {
+  "phrase": "NO PAY NO WAY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FUND THE FIGHT": {
+  "phrase": "FUND THE FIGHT",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: FUND THE FIGHT. FIND A CURE. (serial 75534780)",
+  "marks": [
+   {
+    "serial": "75534780",
+    "wordmark": "FUND THE FIGHT. FIND A CURE.",
+    "classes": [
+     "IC 016",
+     "IC 036",
+     "IC 042"
+    ],
+    "owner": "United States Postal Service (INDEPENDENT ESTABLISHMENT OF THE EXECUTIVE BRANCH OF THE GOVERNMENT; USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "KEEP 'EM ROLLING": {
+  "phrase": "KEEP 'EM ROLLING",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: KEEP 'EM ROLLING (serial 98442694)",
+  "marks": [
+   {
+    "serial": "97239511",
+    "wordmark": "KEEP 'EM ROLLING",
+    "classes": [
+     "IC 007",
+     "IC 037",
+     "IC 042"
+    ],
+    "owner": "George Gerard (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98442694",
+    "wordmark": "KEEP 'EM ROLLING",
+    "classes": [
+     "IC 007",
+     "IC 037",
+     "IC 042"
+    ],
+    "owner": "Madge USA LLC (LIMITED LIABILITY COMPANY; Florida, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "CONVOY READY": {
+  "phrase": "CONVOY READY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TAKE CARE OF YOUR OWN": {
+  "phrase": "TAKE CARE OF YOUR OWN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "READ THE FINE PRINT": {
+  "phrase": "READ THE FINE PRINT",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: READ THE FINE PRINT BEFORE SAYING I DO (serial 97154118)",
+  "marks": [
+   {
+    "serial": "50241739",
+    "wordmark": "GIRL, READ THE FINE PRINT",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Her Signature Services (LIMITED LIABILITY COMPANY; California, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   },
+   {
+    "serial": "97154118",
+    "wordmark": "READ THE FINE PRINT BEFORE SAYING I DO",
+    "classes": [
+     "IC 016",
+     "IC 025"
+    ],
+    "owner": "The Power of One Life Coach, LLC (LIMITED LIABILITY COMPANY; GEORGIA, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "DRAW THE LINE": {
+  "phrase": "DRAW THE LINE",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: MY HALF BEDDING DRAW THE LINE. RECLAIM THE NIGHT. (serial 50113649)",
+  "marks": [
+   {
+    "serial": "88822609",
+    "wordmark": "DRAW THE LINE",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "Michael R. Jeffcoat, Attorney at Law P.A. (professional corporation; SOUTH CAROLINA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88810973",
+    "wordmark": "DRAW THE LINE",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "Ambreesh Cosmetics, LLC (LIMITED LIABILITY COMPANY; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "86946975",
+    "wordmark": "DRAW THE LINE",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Neill Byrnes (INDIVIDUAL; USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "99654077",
+    "wordmark": "BUGLINE DRAW THE LINE AGAINST PESTS",
+    "classes": [
+     "IC 005"
+    ],
+    "owner": "Basil Raad (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97702797",
+    "wordmark": "WHERE DO YOU DRAW THE LINE?",
+    "classes": [
+     "IC 028"
+    ],
+    "owner": "Where Do You Draw The Line, LLC (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97547695",
+    "wordmark": "WHERE DO YOU DRAW THE LINE?",
+    "classes": [
+     "IC 028"
+    ],
+    "owner": "Where Do You Draw The Line, LLC (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99328692",
+    "wordmark": "IT\u2019S BOUNDARY SEASON. DRAW THE LINE.  ~ FIERYFIERCE1",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Keesha Bone Smith (INDIVIDUAL; USA)",
+    "status": "SUSPENDED PENDING ADMINISTRATIVE REVIEW"
+   },
+   {
+    "serial": "50113649",
+    "wordmark": "MY HALF BEDDING DRAW THE LINE. RECLAIM THE NIGHT.",
+    "classes": [
+     "IC 024"
+    ],
+    "owner": "Round Sound Ventures LLC (LIMITED LIABILITY COMPANY; Missouri, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "I WAS THERE": {
+  "phrase": "I WAS THERE",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: I WAS THERE (serial 79236829)",
+  "marks": [
+   {
+    "serial": "79236829",
+    "wordmark": "I WAS THERE",
+    "classes": [
+     "IC 009",
+     "IC 014",
+     "IC 016",
+     "IC 021",
+     "IC 035",
+     "IC 038",
+     "IC 041",
+     "IC 042",
+     "IC 045"
+    ],
+    "owner": "DEVOTIS (SOCI\u00c9T\u00c9 ANONYME (SA); FRANCE)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98211434",
+    "wordmark": "I WAS THERE",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "IVY PASS, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "FIRST EXTENSION - GRANTED"
+   },
+   {
+    "serial": "97260615",
+    "wordmark": "I WAS THERE WHEN",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "NBCUniversal Media, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99519571",
+    "wordmark": "WISH I WAS THERE WITH YOU",
+    "classes": [
+     "IC 009",
+     "IC 038",
+     "IC 042"
+    ],
+    "owner": "Eric K. Dargan (INDIVIDUAL; USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "ALWAYS ROLLING": {
+  "phrase": "ALWAYS ROLLING",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: ALWAYS ROLLING (serial 97297390)",
+  "marks": [
+   {
+    "serial": "97297390",
+    "wordmark": "ALWAYS ROLLING",
+    "classes": [
+     "IC 016",
+     "IC 025"
+    ],
+    "owner": "Geiger, Valerie (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "TELL THE STORY": {
+  "phrase": "TELL THE STORY",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: THE FIRST CHRISTMAS TELL THE STORY BY PLAYING THE GAME! (serial 90518974)",
+  "marks": [
+   {
+    "serial": "98200848",
+    "wordmark": "EXOSOMES TELL THE STORY",
+    "classes": [
+     "IC 005",
+     "IC 010",
+     "IC 044"
+    ],
+    "owner": "XZOM, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "FIFTH EXTENSION - GRANTED"
+   },
+   {
+    "serial": "86662916",
+    "wordmark": "THE NUMBERS TELL THE STORY",
+    "classes": [
+     "(CANCELLED) IC 035",
+     "(CANCELLED) IC 036",
+     "(CANCELLED) IC 044",
+     "IC 042"
+    ],
+    "owner": "OPTUM, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "PARTIAL SECTION 8 & 15 ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "98931052",
+    "wordmark": "LET YOUR SPACE TELL THE STORY",
+    "classes": [
+     "IC 035",
+     "IC 037",
+     "IC 042"
+    ],
+    "owner": "ORI Acquisition, Inc. (CORPORATION; Kentucky, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "85850120",
+    "wordmark": "WE TELL THE STORY OF THE MONEY",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Harper Hofer & Associates, LLC (LIMITED LIABILITY COMPANY; COLORADO, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "97860011",
+    "wordmark": "AV YOU FILM, WE TELL THE STORY",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Dyakonov, Mikhail (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "85850129",
+    "wordmark": "WE TELL THE STORY OF THE MONEY",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "Harper Hofer & Associates, LLC (LIMITED LIABILITY COMPANY; COLORADO, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "85850139",
+    "wordmark": "WE TELL THE STORY OF THE MONEY",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "Harper Hofer & Associates, LLC (LIMITED LIABILITY COMPANY; COLORADO, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "99912420",
+    "wordmark": "THE WISE & THE WOKE WHO GETS TO TELL THE STORY?",
+    "classes": [
+     "IC 025",
+     "IC 041"
+    ],
+    "owner": "Brand Equity Entertainment LLC (LIMITED LIABILITY COMPANY; New York, USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   },
+   {
+    "serial": "90518974",
+    "wordmark": "THE FIRST CHRISTMAS TELL THE STORY BY PLAYING THE GAME!",
+    "classes": [
+     "IC 028"
+    ],
+    "owner": "True Life Games (LIMITED LIABILITY COMPANY; TEXAS, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "LEAD THE BAND": {
+  "phrase": "LEAD THE BAND",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PLAY IT LOUD": {
+  "phrase": "PLAY IT LOUD",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: PLAY IT LOUD. (serial 86775311)",
+  "marks": [
+   {
+    "serial": "86775311",
+    "wordmark": "PLAY IT LOUD.",
+    "classes": [
+     "(CANCELLED) IC 016",
+     "(CANCELLED) IC 018",
+     "IC 025"
+    ],
+    "owner": "Encore Apparel Company, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "PARTIAL SECTION 8 & 15 ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "99800799",
+    "wordmark": "SUENALA MIKEY",
+    "classes": [
+     "IC 009",
+     "IC 041"
+    ],
+    "owner": "Michael Antonio Quevedo Infante (INDIVIDUAL; Dominican Republic)",
+    "status": "PUBLICATION/ISSUE REVIEW COMPLETE"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "GAS! GAS! GAS!": {
+  "phrase": "GAS! GAS! GAS!",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MASK UP OR ELSE": {
+  "phrase": "MASK UP OR ELSE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FOLLOW THE EVIDENCE": {
+  "phrase": "FOLLOW THE EVIDENCE",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: FOLLOW THE EVIDENCE (serial 78934408)",
+  "marks": [
+   {
+    "serial": "78934408",
+    "wordmark": "FOLLOW THE EVIDENCE",
+    "classes": [
+     "IC 009",
+     "IC 035",
+     "IC 042"
+    ],
+    "owner": "BTR Enterprises LLC (LIMITED LIABILITY COMPANY; NEVADA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "98289620",
+    "wordmark": "DATA SEQUI OPEN MINDED SCIENTISTS",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Open Minded Scientists Inc. (non-profit corporation; NEW YORK, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "KEYS AND CUFFS": {
+  "phrase": "KEYS AND CUFFS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CLEAR COMMS": {
+  "phrase": "CLEAR COMMS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PAINT THE SKY": {
+  "phrase": "PAINT THE SKY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "ALWAYS SCANNING": {
+  "phrase": "ALWAYS SCANNING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WEATHER OR NOT": {
+  "phrase": "WEATHER OR NOT",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: WEATHER OR NOT (serial 90001431)",
+  "marks": [
+   {
+    "serial": "78608945",
+    "wordmark": "WEATHER OR NOT",
+    "classes": [
+     "IC 001",
+     "IC 019"
+    ],
+    "owner": "Allied Building Products Corporation (CORPORATION; NEW JERSEY, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "90001431",
+    "wordmark": "WEATHER OR NOT",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Weather or Not Riding Gear, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "77697338",
+    "wordmark": "WEATHER OR NOT",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Weather or Not, Inc. (CORPORATION; KANSAS, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "90308256",
+    "wordmark": "WEATHER OR NOT",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "Ouidad Licensing LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "90001457",
+    "wordmark": "WEATHER OR NOT EQUESTRIAN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Weather or Not Riding Gear, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97206609",
+    "wordmark": "WEATHER OR NOT EQUESTRIAN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Weather or Not Riding Gear, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97206658",
+    "wordmark": "WEATHER OR NOT EQUESTRIAN",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Weather or Not Riding Gear, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88183486",
+    "wordmark": "BE THERE, WEATHER OR NOT.",
+    "classes": [
+     "IC 022"
+    ],
+    "owner": "UNDER THE WEATHER, LLC (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "90977370",
+    "wordmark": "NITROGEN THAT STAYS PUT. WEATHER OR NOT.",
+    "classes": [
+     "IC 001"
+    ],
+    "owner": "Pivot Bio, Inc. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "GUIDE THEM HOME": {
+  "phrase": "GUIDE THEM HOME",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EVERY BLIP COUNTS": {
+  "phrase": "EVERY BLIP COUNTS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TOWER COPIES": {
+  "phrase": "TOWER COPIES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "DATA LINKED": {
+  "phrase": "DATA LINKED",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "RUN THE AIR PICTURE": {
+  "phrase": "RUN THE AIR PICTURE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "THE BIRD FLIES TODAY": {
+  "phrase": "THE BIRD FLIES TODAY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO BIRD LEFT BROKE": {
+  "phrase": "NO BIRD LEFT BROKE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "EVERY TOOL ACCOUNTED FOR": {
+  "phrase": "EVERY TOOL ACCOUNTED FOR",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NOT LOGGED? DIDN'T HAPPEN": {
+  "phrase": "NOT LOGGED? DIDN'T HAPPEN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "GEAR THAT SAVES": {
+  "phrase": "GEAR THAT SAVES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "UNDER PRESSURE": {
+  "phrase": "UNDER PRESSURE",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: PERFORM UNDER PRESSURE (serial 86899068)",
+  "marks": [
+   {
+    "serial": "74159729",
+    "wordmark": "UNDER PRESSURE",
+    "classes": [
+     "IC 016"
+    ],
+    "owner": "ALLERGAN, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "98089918",
+    "wordmark": "UNDER PRESSURE",
+    "classes": [
+     "IC 037"
+    ],
+    "owner": "Mark Mercer (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "74159728",
+    "wordmark": "UNDER PRESSURE",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "ALLERGAN, INC. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "87327811",
+    "wordmark": "UNDER PRESSURE",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "SEESCAN, INC. (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97911062",
+    "wordmark": "UNDER PRESSURE COFFEE",
+    "classes": [
+     "IC 030"
+    ],
+    "owner": "Under Pressure Coffee Inc (CORPORATION; NEW YORK, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "73627098",
+    "wordmark": "PERFORMANCE UNDER PRESSURE",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "CONTINENTAL DISC CORPORATION (CORPORATION; MISSOURI, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "77530928",
+    "wordmark": "PERFORMANCE UNDER PRESSURE",
+    "classes": [
+     "IC 007"
+    ],
+    "owner": "Mi-T-M Corporation (CORPORATION; IOWA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "97571834",
+    "wordmark": "PERFORM UNDER PRESSURE",
+    "classes": [
+     "IC 009",
+     "IC 041"
+    ],
+    "owner": "Neuropeak Pro, LLC (LIMITED LIABILITY COMPANY; MICHIGAN, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99879041",
+    "wordmark": "GRACE UNDER PRESSURE",
+    "classes": [
+     "IC 033"
+    ],
+    "owner": "Grace Under Pressure LLC (LIMITED LIABILITY COMPANY; California, USA)",
+    "status": "NON-FINAL ACTION - MAILED"
+   },
+   {
+    "serial": "90318856",
+    "wordmark": "PERFORMANCE UNDER PRESSURE",
+    "classes": [
+     "IC 006",
+     "IC 011",
+     "IC 017",
+     "IC 037"
+    ],
+    "owner": "INTEREP, INC. (CORPORATION; COLORADO, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE LINE MOVING": {
+  "phrase": "KEEP THE LINE MOVING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "POWER ON THE LINE": {
+  "phrase": "POWER ON THE LINE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KEEP IT COLD": {
+  "phrase": "KEEP IT COLD",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: KEEP IT \"HOT\" KEEP IT \"COLD\" KEEP IT \"CLEAN\" WITH A \"GREEN CANTEEN!\" (serial 86907901)",
+  "marks": [
+   {
+    "serial": "50151628",
+    "wordmark": "KEEP IT COLD",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "PMM IP HOLDINGS, LLC (LIMITED LIABILITY COMPANY; Ohio, USA)",
+    "status": "PUBLISHED FOR OPPOSITION"
+   },
+   {
+    "serial": "99805299",
+    "wordmark": "COOLE, KEEP IT COLD, KEEP IT COOLE!",
+    "classes": [
+     "IC 011"
+    ],
+    "owner": "Christopher D Gourlay (INDIVIDUAL; USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   },
+   {
+    "serial": "86907901",
+    "wordmark": "KEEP IT \"HOT\" KEEP IT \"COLD\" KEEP IT \"CLEAN\" WITH A \"GREEN CANTEEN!\"",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Gossi Inc. (CORPORATION; OHIO, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "BENT NOT BROKEN": {
+  "phrase": "BENT NOT BROKEN",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: BENT, NOT BROKEN (serial 87087156)",
+  "marks": [
+   {
+    "serial": "97834562",
+    "wordmark": "BENT NOT BROKEN",
+    "classes": [
+     "IC 014"
+    ],
+    "owner": "OLIVIA B. (LIMITED LIABILITY COMPANY; NEW YORK, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87087156",
+    "wordmark": "BENT, NOT BROKEN",
+    "classes": [
+     "IC 044"
+    ],
+    "owner": "The Unbattle Project (charitable, non-profit corporation; CALIFORNIA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "HEAVY LIFTER": {
+  "phrase": "HEAVY LIFTER",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SKIDS UP": {
+  "phrase": "SKIDS UP",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: SKIDS/UP FLIGHT CO. (serial 99291273)",
+  "marks": [
+   {
+    "serial": "99291273",
+    "wordmark": "SKIDS/UP FLIGHT CO.",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Skids Up Flight Company LLC (LIMITED LIABILITY COMPANY; California, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "ROTORS TURNING": {
+  "phrase": "ROTORS TURNING",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FEEL THE POWER": {
+  "phrase": "FEEL THE POWER",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: FEEL THE POWER (serial 76387949)",
+  "marks": [
+   {
+    "serial": "98168405",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Integrity Innovations Inc. (CORPORATION; INDIANA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "77834991",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Gail's Powersports, Inc. (CORPORATION; MISSOURI, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "76387949",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Emler, Don (INDIVIDUAL; USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "86346667",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 036"
+    ],
+    "owner": "American International Group, Inc. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "90595973",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "L'OREAL (SOCI\u00c9T\u00c9 ANONYME (SA); FRANCE)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "77702015",
+    "wordmark": "FEEL THE POWER",
+    "classes": [
+     "IC 028"
+    ],
+    "owner": "Penley, Carter L. (INDIVIDUAL; USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "87105051",
+    "wordmark": "LIUNA! FEEL THE POWER",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "Laborers' International Union of North America (non-profit unincorporated association; DISTRICT OF COLUMBIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "85446893",
+    "wordmark": "BEAUTYUNITES FEEL THE POWER",
+    "classes": [
+     "(CANCELLED) IC 042",
+     "(CANCELLED) IC 045",
+     "IC 035",
+     "IC 044"
+    ],
+    "owner": "Beauty Unites, LLC (LIMITED LIABILITY COMPANY; DISTRICT OF COLUMBIA, USA)",
+    "status": "CANCELLATION TERMINATED - SEE TTAB RECORDS"
+   },
+   {
+    "serial": "97575524",
+    "wordmark": "FEEL THE POWER OF JUSTICE",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "The National Injury Law Firm, L.L.C. (LIMITED LIABILITY COMPANY; DISTRICT OF COLUMBIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "76513245",
+    "wordmark": "GORILLA FIREWORKS FEEL THE POWER",
+    "classes": [
+     "IC 013"
+    ],
+    "owner": "Galaxy Fireworks, Inc. (CORPORATION; FLORIDA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "TURN AND BURN": {
+  "phrase": "TURN AND BURN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "BALANCED BLADES": {
+  "phrase": "BALANCED BLADES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "HOLD IT TOGETHER": {
+  "phrase": "HOLD IT TOGETHER",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TILT AND HOLD": {
+  "phrase": "TILT AND HOLD",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CLEAR ABOVE": {
+  "phrase": "CLEAR ABOVE",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: CLEAR ABOVE (serial 90845617)",
+  "marks": [
+   {
+    "serial": "90845617",
+    "wordmark": "CLEAR ABOVE",
+    "classes": [
+     "IC 016"
+    ],
+    "owner": "Midwest Pickers Paradise, LLC (LIMITED LIABILITY COMPANY; ILLINOIS, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "DOORS OPEN": {
+  "phrase": "DOORS OPEN",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: DOORS OPEN FOR THOSE WHO PUSH (serial 50224784)",
+  "marks": [
+   {
+    "serial": "88201656",
+    "wordmark": "DOORS OPEN CONNECT",
+    "classes": [
+     "IC 009",
+     "IC 036"
+    ],
+    "owner": "Reason84 LLC (LIMITED LIABILITY COMPANY; FLORIDA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87710230",
+    "wordmark": "OPEN DOORS, OPEN HEARTS",
+    "classes": [
+     "IC 043",
+     "IC 044"
+    ],
+    "owner": "Ryan House (non-profit corporation; ARIZONA, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "97406049",
+    "wordmark": "WHEN DOORS OPEN, LIVES CHANGE",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "EDUCATION IS FREEDOM FOUNDATION (NON-PROFIT CORPORATION; TEXAS, USA)",
+    "status": "FIFTH EXTENSION - GRANTED"
+   },
+   {
+    "serial": "50224784",
+    "wordmark": "DOORS OPEN FOR THOSE WHO PUSH",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "Johnathan Dane Schuesler (INDIVIDUAL; USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "RAMP DOWN": {
+  "phrase": "RAMP DOWN",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: RAMP-DOWN RESTRAINT (serial 77052271)",
+  "marks": [
+   {
+    "serial": "77052271",
+    "wordmark": "RAMP-DOWN RESTRAINT",
+    "classes": [
+     "IC 009"
+    ],
+    "owner": "Schweitzer Engineering Laboratories, Inc. (CORPORATION; WASHINGTON, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "FOUR ENGINES STRONG": {
+  "phrase": "FOUR ENGINES STRONG",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "READY FOR LAUNCH": {
+  "phrase": "READY FOR LAUNCH",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIFTH GENERATION": {
+  "phrase": "FIFTH GENERATION",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: TITO'S HANDMADE VODKA AWARD WINNING AMERICAN VODKA CRAFTED IN AN OLD FASHIONED POT STILL AUSTIN TEXAS DISTILLED & BOTTLED BY FIFTH GENERATION, INC. AUSTIN, TX. 40% ALC./VOL. (serial 87541469)",
+  "marks": [
+   {
+    "serial": "97636399",
+    "wordmark": "FIFTH GENERATION",
+    "classes": [
+     "IC 033"
+    ],
+    "owner": "Fifth Generation, Inc. (CORPORATION; TEXAS, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88839975",
+    "wordmark": "5TH FIFTH GENERATION",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "The Darent Wax Company Limited (limited company (ltd.); UNITED KINGDOM)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97513378",
+    "wordmark": "FIFTH GENERATION 5TH COFFEE",
+    "classes": [
+     "IC 030"
+    ],
+    "owner": "Rural Coffee LLC (LIMITED LIABILITY COMPANY; NEW YORK, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "77779751",
+    "wordmark": "ADAM BROTHERS FAMILY FARMS CALIFORNIA FRESH PRODUCE FIFTH GENERATION",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "ADAM BROS. PRODUCE SALES, INC. (CORPORATION; CALIFORNIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "87541469",
+    "wordmark": "TITO'S HANDMADE VODKA AWARD WINNING AMERICAN VODKA CRAFTED IN AN OLD FASHIONED POT STILL AUSTIN TEXAS DISTILLED & BOTTLED BY FIFTH GENERATION, INC. AUSTIN, TX. 40% ALC./VOL.",
+    "classes": [
+     "IC 033"
+    ],
+    "owner": "Fifth Generation, Inc. (CORPORATION; TEXAS, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "SKIN IN THE GAME": {
+  "phrase": "SKIN IN THE GAME",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: NEW SKIN IN THE GAME (serial 99104724)",
+  "marks": [
+   {
+    "serial": "88559892",
+    "wordmark": "SKIN IN THE GAME",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Global Writes Inc. (CORPORATION; NEW YORK, USA)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "99121755",
+    "wordmark": "SKIN IN THE GAME",
+    "classes": [
+     "IC 035",
+     "IC 041"
+    ],
+    "owner": "Intact America (CORPORATION; Delaware, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88737837",
+    "wordmark": "SKIN IN THE GAME",
+    "classes": [
+     "IC 036",
+     "IC 037",
+     "IC 039",
+     "IC 041",
+     "IC 045"
+    ],
+    "owner": "METREA MANAGEMENT LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "FIFTH EXTENSION - GRANTED"
+   },
+   {
+    "serial": "99211833",
+    "wordmark": "SKIN IN THE GAME",
+    "classes": [
+     "IC 035",
+     "IC 041"
+    ],
+    "owner": "Intact America (CORPORATION; Delaware, USA)",
+    "status": "PUBLISHED FOR OPPOSITION"
+   },
+   {
+    "serial": "97725703",
+    "wordmark": "SKIN IN THE GAME",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "Po Athletic Ltd. (CORPORATION; CANADA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99104724",
+    "wordmark": "NEW SKIN IN THE GAME",
+    "classes": [
+     "IC 040"
+    ],
+    "owner": "NEXTGEN BIOLOGICS, INC. (CORPORATION; Delaware, USA)",
+    "status": "FIRST EXTENSION - GRANTED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "LOAD IT RIGHT": {
+  "phrase": "LOAD IT RIGHT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SAFE TO FLY": {
+  "phrase": "SAFE TO FLY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIND THE WAY": {
+  "phrase": "FIND THE WAY",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: WE FIND THE WAY NIPPON EXPRESS (serial 79245709)",
+  "marks": [
+   {
+    "serial": "76372931",
+    "wordmark": "WE FIND THE WAY",
+    "classes": [
+     "IC 042"
+    ],
+    "owner": "Rembolt Ludtke & Berger LLP (LIMITED LIABILITY PARTNERSHIP; NEBRASKA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "50036418",
+    "wordmark": "FIND THE WAY THROUGH THE OUTDOORS DIVINITY OUTDOORS",
+    "classes": [
+     "IC 036",
+     "IC 041"
+    ],
+    "owner": "Divinity Outdoors (TRUST; Texas, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   },
+   {
+    "serial": "90581721",
+    "wordmark": "WHEN UP INVADES STUCK YOU'LL FIND THE WAY OUT! STUCK UP",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Elizabeth Lambert, LLC (LIMITED LIABILITY COMPANY; WASHINGTON, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "87630235",
+    "wordmark": "WE FIND THE WAY NIPPON EXPRESS",
+    "classes": [
+     "IC 039"
+    ],
+    "owner": "Nippon Express Co., Ltd. (CORPORATION; JAPAN)",
+    "status": "SECTION 8-ACCEPTED"
+   },
+   {
+    "serial": "79245709",
+    "wordmark": "WE FIND THE WAY NIPPON EXPRESS",
+    "classes": [
+     "IC 037"
+    ],
+    "owner": "NIPPON EXPRESS CO., LTD. (CORPORATION; JAPAN)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "LOCK ON": {
+  "phrase": "LOCK ON",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: WE'VE GOT A LOCK ON SAFETY...AND MORE (serial 98496771)",
+  "marks": [
+   {
+    "serial": "88418383",
+    "wordmark": "LOCK-ON",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Unger Marketing International, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99008635",
+    "wordmark": "LOCK-ON",
+    "classes": [
+     "IC 008",
+     "IC 021"
+    ],
+    "owner": "Unger Marketing International, LLC (LIMITED LIABILITY COMPANY; Delaware, USA)",
+    "status": "FIRST EXTENSION - GRANTED"
+   },
+   {
+    "serial": "90832609",
+    "wordmark": "LOCK-ON",
+    "classes": [
+     "IC 007"
+    ],
+    "owner": "Shop-Vac USA, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88097083",
+    "wordmark": "LOCK ON",
+    "classes": [
+     "IC 006",
+     "IC 021"
+    ],
+    "owner": "Matthew Echols (INDIVIDUAL; USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88418371",
+    "wordmark": "LOCK-ON",
+    "classes": [
+     "IC 021"
+    ],
+    "owner": "Unger Marketing International, LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "76242232",
+    "wordmark": "LOCK ON",
+    "classes": [
+     "IC 007"
+    ],
+    "owner": "Shop-Vac Corporation (CORPORATION; NEW JERSEY, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "98356401",
+    "wordmark": "LOCK ON",
+    "classes": [
+     "IC 006"
+    ],
+    "owner": "Wang, Yang (INDIVIDUAL; CHINA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "88345862",
+    "wordmark": "WE'VE GOT A LOCK ON SECURITY",
+    "classes": [
+     "IC 006",
+     "IC 012"
+    ],
+    "owner": "Winner International Royalty LLC (LIMITED LIABILITY COMPANY; DELAWARE, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   },
+   {
+    "serial": "77552223",
+    "wordmark": "GIVING YOU A LOCK ON GREEN",
+    "classes": [
+     "IC 020",
+     "IC 037"
+    ],
+    "owner": "Reynolds Consumer Products, Inc. (CORPORATION; DELAWARE, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "98495210",
+    "wordmark": "WE'VE GOT A LOCK ON FIREARM SAFETY",
+    "classes": [
+     "IC 013",
+     "IC 018"
+    ],
+    "owner": "REGAL PRODUCTS LLC (LIMITED LIABILITY COMPANY; Delaware, USA)",
+    "status": "THIRD EXTENSION - GRANTED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "WIRED FOR LIFT": {
+  "phrase": "WIRED FOR LIFT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "ARMED AND WIRED": {
+  "phrase": "ARMED AND WIRED",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WIRED TO TILT": {
+  "phrase": "WIRED TO TILT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CURRENT EVENTS": {
+  "phrase": "CURRENT EVENTS",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: ENTERTAINMENT SERVICES IN THE NATURE OF PRODUCTION AND DISTRIBUTION OF MOTION PICTURES AND TELEVISION PROGRAMS; PROVIDING A WEBSITE FEATURING NON-DOWNLOADABLE VIDEOS IN THE FIELD OF ENTERTAINMENT; ENTERTAINMENT SERVICES IN THE NATURE OF DEVELOPMENT AND PRODUCTION OF VIDEO GAMES; MUSIC PRODUCTION AND RECORDING LABEL SERVICES; ONLINE RADIO BROADCASTING SERVICES FEATURING MUSIC AND ENTERTAINMENT CONTENT; STREAMING OF AUDIO AND VISUAL MATERIAL VIA THE INTERNET; PRODUCTION AND DISTRIBUTION OF NEWS PROGRAMS AND CURRENT EVENTS PROGRAMMING. (serial 99850253)",
+  "marks": [
+   {
+    "serial": "86037942",
+    "wordmark": "CURRENT EVENTS WEEKLY",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Innovations Associates (LIMITED LIABILITY COMPANY; OREGON, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "97429875",
+    "wordmark": "LEGAL ANATOMY OF CURRENT EVENTS",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Bell & Pollock P.C. (professional corporation; COLORADO, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99850253",
+    "wordmark": "ENTERTAINMENT SERVICES IN THE NATURE OF PRODUCTION AND DISTRIBUTION OF MOTION PICTURES AND TELEVISION PROGRAMS; PROVIDING A WEBSITE FEATURING NON-DOWNLOADABLE VIDEOS IN THE FIELD OF ENTERTAINMENT; ENTERTAINMENT SERVICES IN THE NATURE OF DEVELOPMENT AND PRODUCTION OF VIDEO GAMES; MUSIC PRODUCTION AND RECORDING LABEL SERVICES; ONLINE RADIO BROADCASTING SERVICES FEATURING MUSIC AND ENTERTAINMENT CONTENT; STREAMING OF AUDIO AND VISUAL MATERIAL VIA THE INTERNET; PRODUCTION AND DISTRIBUTION OF NEWS PROGRAMS AND CURRENT EVENTS PROGRAMMING.",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Weaponized Entertainment (LIMITED LIABILITY COMPANY; North Carolina, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "HOT WIRES": {
+  "phrase": "HOT WIRES",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: HOT WIRES (serial 73264107)",
+  "marks": [
+   {
+    "serial": "73264107",
+    "wordmark": "HOT WIRES",
+    "classes": [
+     "IC 015"
+    ],
+    "owner": "MUSIC PEOPLE, INC., THE (CORPORATION; CONNECTICUT, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "STEALTH WIRED": {
+  "phrase": "STEALTH WIRED",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "SMALL WORK": {
+  "phrase": "SMALL WORK",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: \"A SMALL WORK OF ART\" (serial 75840532)",
+  "marks": [
+   {
+    "serial": "75840532",
+    "wordmark": "\"A SMALL WORK OF ART\"",
+    "classes": [
+     "IC 016"
+    ],
+    "owner": "Attwooll, Kim (INDIVIDUAL; USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "SECURE THE SIGNAL": {
+  "phrase": "SECURE THE SIGNAL",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PRECISELY RIGHT": {
+  "phrase": "PRECISELY RIGHT",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: PRECISELY RIGHT (serial 73249769)",
+  "marks": [
+   {
+    "serial": "73249769",
+    "wordmark": "PRECISELY RIGHT",
+    "classes": [
+     "IC 003"
+    ],
+    "owner": "Ogilvie Products, Inc. (CORPORATION; NEW JERSEY, USA)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "BOMBS ON TARGET": {
+  "phrase": "BOMBS ON TARGET",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "PARTS ARE HERE": {
+  "phrase": "PARTS ARE HERE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "LOGGED IN": {
+  "phrase": "LOGGED IN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FORECAST CALLS FOR WIN": {
+  "phrase": "FORECAST CALLS FOR WIN",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "BUILD THE RUNWAY": {
+  "phrase": "BUILD THE RUNWAY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FLIGHT PLANNED": {
+  "phrase": "FLIGHT PLANNED",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NOTHING FLIES OVER": {
+  "phrase": "NOTHING FLIES OVER",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "KEEP THE SCOPES HOT": {
+  "phrase": "KEEP THE SCOPES HOT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "OWN THE AIRSPACE": {
+  "phrase": "OWN THE AIRSPACE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CLEARED HOT": {
+  "phrase": "CLEARED HOT",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: CLEARED HOT! (serial 86348690)",
+  "marks": [
+   {
+    "serial": "86348690",
+    "wordmark": "CLEARED HOT!",
+    "classes": [
+     "IC 016",
+     "IC 041"
+    ],
+    "owner": "VAI Consulting and Training LLC (LIMITED LIABILITY COMPANY; VIRGINIA, USA)",
+    "status": "SECTION 8 & 15-ACCEPTED AND ACKNOWLEDGED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "SUPPORT FROM ABOVE": {
+  "phrase": "SUPPORT FROM ABOVE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "CLEARED TO LAND": {
+  "phrase": "CLEARED TO LAND",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NO PILOT NO PROBLEM": {
+  "phrase": "NO PILOT NO PROBLEM",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIRST IN, LAST OUT": {
+  "phrase": "FIRST IN, LAST OUT",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: FIRST IN LAST OUT (serial 85217009)",
+  "marks": [
+   {
+    "serial": "85217009",
+    "wordmark": "FIRST IN LAST OUT",
+    "classes": [
+     "(CANCELLED) IC 016",
+     "(CANCELLED) IC 035",
+     "IC 009",
+     "IC 018",
+     "IC 025"
+    ],
+    "owner": "Sisco Textiles N.V. (CORPORATION; NETHERLANDS ANTILLES)",
+    "status": "REGISTERED AND RENEWED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "SHIFT CHANGE IS A MYTH": {
+  "phrase": "SHIFT CHANGE IS A MYTH",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "NOBODY CALLS US BECAUSE IT'S GOING WELL": {
+  "phrase": "NOBODY CALLS US BECAUSE IT'S GOING WELL",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "YOUR WORST DAY IS OUR TUESDAY": {
+  "phrase": "YOUR WORST DAY IS OUR TUESDAY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "WE RUN IN": {
+  "phrase": "WE RUN IN",
+  "verdict": "BLOCK",
+  "why": "live clothing/retail mark: WE RUN IN. (serial 97918498)",
+  "marks": [
+   {
+    "serial": "97918501",
+    "wordmark": "WE RUN IN.",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "GOFASTER LLC (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "97918498",
+    "wordmark": "WE RUN IN.",
+    "classes": [
+     "IC 025"
+    ],
+    "owner": "GOFASTER LLC (LIMITED LIABILITY COMPANY; OHIO, USA)",
+    "status": "REGISTERED"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "TURN TO THE RIGHT, RIG UP TIGHT": {
+  "phrase": "TURN TO THE RIGHT, RIG UP TIGHT",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MUD, IRON AND OVERTIME": {
+  "phrase": "MUD, IRON AND OVERTIME",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "IF IT AIN'T LEAKING, IT AIN'T OURS": {
+  "phrase": "IF IT AIN'T LEAKING, IT AIN'T OURS",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "HITCH LIFE": {
+  "phrase": "HITCH LIFE",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "TRIPPING PIPE AND TAKING NAMES": {
+  "phrase": "TRIPPING PIPE AND TAKING NAMES",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "MISSION FIRST": {
+  "phrase": "MISSION FIRST",
+  "verdict": "REVIEW",
+  "why": "live mark contains it: MISSION FIRST. EVERY INDIVIDUAL, EVERY DAY. (serial 88728168)",
+  "marks": [
+   {
+    "serial": "99363207",
+    "wordmark": "MISSION FIRST",
+    "classes": [
+     "IC 045"
+    ],
+    "owner": "Mission First, Inc. (NON-PROFIT CORPORATION; Indiana, USA)",
+    "status": "NOTICE OF ALLOWANCE - ISSUED"
+   },
+   {
+    "serial": "99797725",
+    "wordmark": "MISSION FIRST CYBER",
+    "classes": [
+     "IC 035",
+     "IC 042"
+    ],
+    "owner": "Mission First Cyber, LLC (LIMITED LIABILITY COMPANY; Maryland, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "98549598",
+    "wordmark": "MISSION FIRST TACTICAL",
+    "classes": [
+     "IC 013",
+     "IC 018",
+     "IC 021",
+     "IC 025"
+    ],
+    "owner": "Mission First Tactical, LLC (LIMITED LIABILITY COMPANY; Pennsylvania, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "50000649",
+    "wordmark": "MISSION FIRST MINDSET",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "Amanda Rose Garcia (INDIVIDUAL; USA)",
+    "status": "PUBLISHED FOR OPPOSITION"
+   },
+   {
+    "serial": "99082501",
+    "wordmark": "M1 MISSION FIRST",
+    "classes": [
+     "IC 037"
+    ],
+    "owner": "M1 Support Services, LP (LIMITED PARTNERSHIP; Texas, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99082510",
+    "wordmark": "M1 MISSION FIRST",
+    "classes": [
+     "IC 037"
+    ],
+    "owner": "M1 Support Services, LP (LIMITED PARTNERSHIP; Texas, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "86365504",
+    "wordmark": "MISSION FIRST TACTICAL",
+    "classes": [
+     "IC 013"
+    ],
+    "owner": "Mission First Tactical, LLC (LIMITED LIABILITY COMPANY; PENNSYLVANIA, USA)",
+    "status": "REGISTERED AND RENEWED"
+   },
+   {
+    "serial": "50260988",
+    "wordmark": "MISSION-FIRST GRANTWRITING",
+    "classes": [
+     "IC 035"
+    ],
+    "owner": "LC Ventures Holdings LLC (LIMITED LIABILITY COMPANY; Wyoming, USA)",
+    "status": "NEW APPLICATION - RECORD INITIALIZED NOT ASSIGNED TO EXAMINER"
+   },
+   {
+    "serial": "97338060",
+    "wordmark": "MISSION FIRST. PEOPLE ALWAYS.",
+    "classes": [
+     "IC 035",
+     "IC 041"
+    ],
+    "owner": "Journey Forward Strategies, LLC (LIMITED LIABILITY COMPANY; GEORGIA, USA)",
+    "status": "REGISTERED"
+   },
+   {
+    "serial": "99460429",
+    "wordmark": "MISSION FIRST. INNOVATION ALWAYS.",
+    "classes": [
+     "IC 041"
+    ],
+    "owner": "VETERANS ONE-STOP OF WNY, INC. (CORPORATION; New York, USA)",
+    "status": "PUBLISHED FOR OPPOSITION"
+   }
+  ],
+  "checked": "2026-12-22"
+ },
+ "FIELD FORCE SUPPLY COMPANY": {
+  "phrase": "FIELD FORCE SUPPLY COMPANY",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ },
+ "FIELD FORCE SUPPLY CO": {
+  "phrase": "FIELD FORCE SUPPLY CO",
+  "verdict": "CLEAR",
+  "why": "no live registered or pending mark contains this phrase",
+  "marks": [],
+  "checked": "2026-12-22"
+ }
+}
